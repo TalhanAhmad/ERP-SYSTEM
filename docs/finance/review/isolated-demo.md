@@ -2,6 +2,10 @@
 
 Delivered 22 November 2026; browser/security verification 24 November and merged-main verification 25 November 2026, Asia/Karachi. Talha chose the isolated synthetic demo and then explicitly chose to keep it local after hosted capacity was unavailable. This is a separate review environment; the existing Vercel ERP and intended real Finance Owner are unchanged.
 
+## Usability update — 26 November 2026
+
+The running local demo now includes Finance overview, grouped searchable navigation and date-preserving statement links. See [the usability review](usability-review.md) and [Word report](../Encova_Finance_Usability_Report.docx) for the measured desktop/mobile changes, actual checks and publication status. Accounts, passwords and books are retained; this UI source is on finance/usability-review and is not yet merged.
+
 ## Open and sign in
 
 Open http://localhost:49278/login on this Mac. Use finance.owner@example.test for the Finance Owner. Initial passwords for all six accounts are in the private local file `.local/finance-demo/logins.json`; they are excluded from Git and this report. Do not use the live ERP credentials here.
@@ -30,6 +34,14 @@ pnpm finance:demo:stop
 Start runs in the foreground and can also be stopped with Ctrl+C. First initialization applies all 84 migrations to its own PostgreSQL cluster, creates six synthetic identities and nine normally posted sources, then builds a separate application copy. Restart rebuilds that copy and retains accounts, password changes, books and audit history. A duplicate start detects the owned running process and returns its URL. The generated manifest chooses ports on first use; use the URL printed by the command on another checkout rather than assuming this Mac's port. The private logins file records initial credentials only; it cannot recover a password you later change.
 
 The verifier signs in as all six accounts, creates and voids one unposted synthetic draft, and creates a private review export. These retained audit records are intentional. It does not reset the books or add a posted journal. If you edit/post sample books yourself, the exact baseline assertions can fail; stop and inspect your changes rather than deleting financial history to pass verification. Private logs, data, source copy and screenshots remain under `.local/finance-demo/`.
+
+## If the local login page is unavailable
+
+This demo is available only while its local server is running on this Mac. If the browser reports a refused connection or cannot reach localhost, open a terminal in this repository and run `pnpm finance:demo`. Keep that terminal running and wait for `Finance demo ready` before signing in. A production rebuild can take several minutes; the isolated build now has a ten-minute limit, while other setup commands retain their four-minute limit. Closing/stopping the launcher or restarting the Mac can make the local address unavailable; restart retains the existing accounts and books.
+
+Use the exact printed localhost address. The synthetic finance credentials belong to this local environment; the private logins file lists initial passwords and does not track any password you change later. If the page loads but rejects sign-in, record the address and error message instead of deleting the database or reseeding accounts.
+
+On 29 November the server was unreachable. The first restart failed after the four-minute setup budget while production build tracing was still running. The limit was increased only for the isolated Next build, then restart, HTTP 200, existing owner sign-in and Finance overview access passed. [Recovery evidence](evidence/local-demo-recovery-2026-11-29.json) records the result. Credentials were retained. This changes no hosted ERP timeout or deployment.
 
 ## Expected sample statements
 
