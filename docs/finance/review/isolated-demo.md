@@ -35,6 +35,14 @@ Start runs in the foreground and can also be stopped with Ctrl+C. First initiali
 
 The verifier signs in as all six accounts, creates and voids one unposted synthetic draft, and creates a private review export. These retained audit records are intentional. It does not reset the books or add a posted journal. If you edit/post sample books yourself, the exact baseline assertions can fail; stop and inspect your changes rather than deleting financial history to pass verification. Private logs, data, source copy and screenshots remain under `.local/finance-demo/`.
 
+## If the local login page is unavailable
+
+This demo is available only while its local server is running on this Mac. If the browser reports a refused connection or cannot reach localhost, open a terminal in this repository and run `pnpm finance:demo`. Keep that terminal running and wait for `Finance demo ready` before signing in. A production rebuild can take several minutes; the isolated build now has a ten-minute limit, while other setup commands retain their four-minute limit. Closing/stopping the launcher or restarting the Mac can make the local address unavailable; restart retains the existing accounts and books.
+
+Use the exact printed localhost address. The synthetic finance credentials belong to this local environment; the private logins file lists initial passwords and does not track any password you change later. If the page loads but rejects sign-in, record the address and error message instead of deleting the database or reseeding accounts.
+
+On 29 November the server was unreachable. The first restart failed after the four-minute setup budget while production build tracing was still running. The limit was increased only for the isolated Next build, then restart, HTTP 200, existing owner sign-in and Finance overview access passed. [Recovery evidence](evidence/local-demo-recovery-2026-11-29.json) records the result. Credentials were retained. This changes no hosted ERP timeout or deployment.
+
 ## Expected sample statements
 
 | January 2020 measure | Exact PKR value |

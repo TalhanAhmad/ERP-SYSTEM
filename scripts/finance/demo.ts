@@ -117,14 +117,14 @@ if (!existsSync(path.join(paths.app, "node_modules")))
 const logPath = path.join(paths.root, "setup.log");
 await writeFile(logPath, "", { mode: 0o600 });
 await chmod(logPath, 0o600);
-function command(args: string[], operator = false) {
+function command(args: string[], operator = false, timeout = 240_000) {
   const fd = openSync(logPath, "a", 0o600);
   try {
     execFileSync("pnpm", args, {
       cwd: paths.app,
       env: demoEnvironment(m, operator),
       stdio: ["ignore", fd, fd],
-      timeout: 240000,
+      timeout,
     });
   } catch {
     throw Error("Demo setup command failed; inspect the private setup log.");
@@ -198,7 +198,8 @@ try {
       ],
       true,
     );
-  await command(["exec", "next", "build", "--webpack"]);
+  // Local production tracing can exceed four minutes on a busy Mac.
+  await command(["exec", "next", "build", "--webpack"], false, 600_000);
   child = spawn(
     process.execPath,
     [

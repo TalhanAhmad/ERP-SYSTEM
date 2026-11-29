@@ -1,4 +1,4 @@
-# Finance usability review — updated 27 November 2026
+# Finance usability review — updated 29 November 2026
 
 Talha selected a review of the local finance screens and fixes for observed usability issues. Hosting stays local. The review covers the finance landing page, profit and loss, invoices/register, new invoice, new bill, new journal and report export form on desktop and mobile.
 
@@ -57,3 +57,10 @@ Desktop finance overview:
 Retained sample profit:
 
 ![Unchanged exact January sample profit on mobile](evidence/usability-mobile-profit.png)
+
+
+## Availability follow-up — 29 November 2026
+
+The complete fresh CI45886888044 passed on the menu/focus fix da6802057abed38bf51d22250e0e8da44996220f: all 1,229 tests (358 unit, 806 PostgreSQL, 65 Chromium), 84 migrations, both builds, types/lint and 250 API/documentation contracts. This supersedes the pending-CI status recorded on 27 November; no merge has occurred.
+
+The local login server had stopped. A restart encountered the isolated launcher's four-minute build budget during production tracing. Only that local Next build budget was increased to ten minutes; other setup command limits remain four minutes. The rebuilt app accepted existing owner credentials and opened Finance overview. See [restart guidance and recovery evidence](isolated-demo.md#if-the-local-login-page-is-unavailable). The small launcher change has fresh CI independently tracked in PR10; prior success applies to da68020. No further financial mutation tests were needed for a process-budget change; actual successful launch/sign-in, strict TypeScript and clean lint verify the repair.

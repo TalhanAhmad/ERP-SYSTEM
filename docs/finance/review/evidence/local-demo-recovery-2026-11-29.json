@@ -1,0 +1,12 @@
+{
+  "checkedOn": "2026-11-29",
+  "timezone": "Asia/Karachi",
+  "initialConnection": "REFUSED",
+  "afterRestartHTTP": 200,
+  "ownerLogin": "passed",
+  "financeAccess": "passed",
+  "credentialReset": false,
+  "change": "Local isolated Next build timeout only; other setup commands keep their original limit.",
+  "localBuildTimeoutMs": 600000,
+  "launcherSha256": "df2ab9ea547ddf06f648370b0b575c7d00899b1f6a9a2c659cf7250723fb6ea3"
+}
