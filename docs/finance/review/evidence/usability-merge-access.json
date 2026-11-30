@@ -1,0 +1,32 @@
+{
+  "checkedOn": "2026-11-30",
+  "timezone": "Asia/Karachi",
+  "mergeCommit": "cb8583a69de20632410b3ce7d9e597d4d055e0ae",
+  "pr": 10,
+  "state": "MERGED",
+  "postMergeCI": "https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/46260741122",
+  "conclusion": "success",
+  "sameTestedPrTree": true,
+  "loginHTTP": 200,
+  "ownerLogin": "passed",
+  "financeAccess": "passed",
+  "sourceChanges": false,
+  "credentialReset": false,
+  "hosting": "LOCAL_ONLY",
+  "companyReview": "PENDING",
+  "userConfirmedFinanceOpens": true,
+  "mergedAt": "2026-11-29T12:08:50Z",
+  "finalPrSource": "09f8ddd11a03e0cc3ba540e50ee525a3d8d00e7d",
+  "openPRs": 0,
+  "detachedRecovery": {
+    "checkedOn": "2026-11-30",
+    "timezone": "Asia/Karachi",
+    "http": 200,
+    "ownerLogin": "passed",
+    "financeAccess": "passed",
+    "launchMode": "DETACHED_LOCAL_PROCESS_SESSION",
+    "credentialReset": false,
+    "sourceChanges": false
+  },
+  "userConfirmationScope": "Initial owner browser access; subsequent detached recovery was independently browser-verified."
+}

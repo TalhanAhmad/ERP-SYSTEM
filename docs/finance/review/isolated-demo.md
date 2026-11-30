@@ -4,7 +4,7 @@ Delivered 22 November 2026; browser/security verification 24 November and merged
 
 ## Usability update — 26 November 2026
 
-The running local demo now includes Finance overview, grouped searchable navigation and date-preserving statement links. See [the usability review](usability-review.md) and [Word report](../Encova_Finance_Usability_Report.docx) for the measured desktop/mobile changes, actual checks and publication status. Accounts, passwords and books are retained; this UI source is on finance/usability-review and is not yet merged.
+The running local demo now includes Finance overview, grouped searchable navigation and date-preserving statement links. See [the usability review](usability-review.md) and [Word report](../Encova_Finance_Usability_Report.docx) for the measured desktop/mobile changes, actual checks and publication status. Accounts, passwords and books are retained. This UI/recovery source is merged through PR #10 at cb8583a; post-merge CI passed.
 
 ## Open and sign in
 
@@ -38,6 +38,8 @@ The verifier signs in as all six accounts, creates and voids one unposted synthe
 ## If the local login page is unavailable
 
 This demo is available only while its local server is running on this Mac. If the browser reports a refused connection or cannot reach localhost, open a terminal in this repository and run `pnpm finance:demo`. Keep that terminal running and wait for `Finance demo ready` before signing in. A production rebuild can take several minutes; the isolated build now has a ten-minute limit, while other setup commands retain their four-minute limit. Closing/stopping the launcher or restarting the Mac can make the local address unavailable; restart retains the existing accounts and books.
+
+The current assistant-started launcher uses a separate background process session with private logs, so a foreground command window is not required for that launch. Use `pnpm finance:demo:stop` to stop the owned demo. A Mac restart still requires starting the demo again.
 
 Use the exact printed localhost address. The synthetic finance credentials belong to this local environment; the private logins file lists initial passwords and does not track any password you change later. If the page loads but rejects sign-in, record the address and error message instead of deleting the database or reseeding accounts.
 
@@ -86,6 +88,12 @@ On 24 November, all seven actual running-demo browser/security scenarios passed 
 PR #9 merged into main on 24 November 2026 at 22:13:15 Asia/Karachi, commit 9b96866a9142edc0f8f52061c7a7deb34f8bc2c2. Its final PR source b667d2d passed CI45397129257 before merge. [Post-merge CI45446116853](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/45446116853) passed all required steps: 84 fresh migrations, TypeScript/lint, the complete unit/PostgreSQL/Chromium suites, both production builds and 250 API/documentation contracts. The merged file tree exactly matches the tested final PR source. No application/schema changes were needed in this handoff.
 
 On 25 November the retained local login returned HTTP 200. The most recent seven-scenario browser/security verification remains the passing 24 November run; it was not repeated for these documentation-only changes. Use the walkthrough in [the review workbook](reviewer-workbook.md) to inspect the demo. Actual reviewer decisions remain unfilled.
+
+## Current handoff — 30 November 2026
+
+[PR #10](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/10) merged on 29 November 2026 at 17:08:50 Asia/Karachi, commit cb8583a69de20632410b3ce7d9e597d4d055e0ae. Final PR source 09f8ddd passed CI46258136260 before merge. [Post-merge CI46260741122](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/46260741122) passed the complete unit/PostgreSQL/Chromium suites, 84 fresh migrations, strict TypeScript/lint, both production builds and 250 API/documentation contracts. The merged file tree exactly matches the tested final PR source.
+
+The local login returned HTTP 200; a fresh browser signed in with the existing owner credentials and opened Finance overview. Talha confirmed “Yes, Finance opens.” This closes the reported access issue. The server was already running, so no restart, credential reset, reseed or financial mutation was performed for this check. This is access confirmation only; actual company accounting/policy acceptance remains pending. The local-only hosting choice is unchanged.
 
 ## Mobile review evidence
 

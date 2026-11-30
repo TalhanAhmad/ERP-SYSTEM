@@ -1,4 +1,6 @@
-# Finance usability review — updated 29 November 2026
+# Finance usability review — updated 30 November 2026
+
+Current status: [PR #10](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/10) is merged at cb8583a and [post-merge CI](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/46260741122) passed. Talha confirmed Finance access on 30 November. The dated sections below retain earlier publication states.
 
 Talha selected a review of the local finance screens and fixes for observed usability issues. Hosting stays local. The review covers the finance landing page, profit and loss, invoices/register, new invoice, new bill, new journal and report export form on desktop and mobile.
 
@@ -64,3 +66,10 @@ Retained sample profit:
 The complete fresh CI45886888044 passed on the menu/focus fix da6802057abed38bf51d22250e0e8da44996220f: all 1,229 tests (358 unit, 806 PostgreSQL, 65 Chromium), 84 migrations, both builds, types/lint and 250 API/documentation contracts. This supersedes the pending-CI status recorded on 27 November; no merge has occurred.
 
 The local login server had stopped. A restart encountered the isolated launcher's four-minute build budget during production tracing. Only that local Next build budget was increased to ten minutes; other setup command limits remain four minutes. The rebuilt app accepted existing owner credentials and opened Finance overview. See [restart guidance and recovery evidence](isolated-demo.md#if-the-local-login-page-is-unavailable). The small launcher change has fresh CI independently tracked in PR10; prior success applies to da68020. No further financial mutation tests were needed for a process-budget change; actual successful launch/sign-in, strict TypeScript and clean lint verify the repair.
+
+
+## Merged verification and access handoff — 30 November 2026
+
+[PR #10](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/10) merged on 29 November 2026 at 17:08:50 Asia/Karachi, commit cb8583a69de20632410b3ce7d9e597d4d055e0ae. Final PR source 09f8ddd passed CI46258136260 before merge. [Post-merge CI46260741122](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/46260741122) passed the complete unit/PostgreSQL/Chromium suites, 84 fresh migrations, strict TypeScript/lint, both production builds and 250 API/documentation contracts. The merged file tree exactly matches the tested final PR source.
+
+The earlier complete PR verification covered 1,229 tests (358 unit, 806 PostgreSQL, 65 Chromium); all corresponding merged-main steps passed again. Completed job/step results were inspected directly. A separate full-log retrieval timed out, so no new merged-run timing is asserted. Fresh-browser local owner login/Finance access passed and Talha confirmed Finance opens in their browser. No implementation changes or additional financial tests were required for this handoff. Current report/progress records supersede the historical pending-CI/merge paragraphs above. Actual company-policy/accounting review and future hosted setup remain pending.

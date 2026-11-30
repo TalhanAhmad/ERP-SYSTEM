@@ -14,6 +14,8 @@ The isolated demo is available at http://localhost:49278/login on this Mac. Sign
 
 Record any desired interface/workflow changes with the page, role, steps and expected result. Fill the review record below only after your own review. The example chart, fiscal dates and tax-free sample transactions do not establish real company choices. Email/external file storage remain unconnected; hosted finance setup stays deferred at the owner's request. See [the complete local guide](isolated-demo.md) for start/stop, persistence and safe verification boundaries.
 
+Access check, 30 November 2026: owner sign-in/Finance overview passed and Talha confirmed Finance opens. PR #10 is merged and post-merge CI passed. The policy/review fields below remain pending; successful access alone does not approve the accounting examples or company settings.
+
 ## Read these representative statements
 
 [Observed acceptance statements](acceptance-fixture.md) and [machine-readable evidence](acceptance-fixture.json) come from nine actual posted synthetic sources with zero opening, PKR currency, no tax, no January depreciation and explicit cash classifications. They are examples to review, not company books.
