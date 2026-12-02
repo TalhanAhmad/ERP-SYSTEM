@@ -1,4 +1,4 @@
-# Finance usability review — updated 30 November 2026
+# Finance usability review — updated 2 December 2026
 
 Current status: [PR #10](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/10) is merged at cb8583a and [post-merge CI](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/46260741122) passed. Talha confirmed Finance access on 30 November. The dated sections below retain earlier publication states.
 
@@ -73,3 +73,20 @@ The local login server had stopped. A restart encountered the isolated launcher'
 [PR #10](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/10) merged on 29 November 2026 at 17:08:50 Asia/Karachi, commit cb8583a69de20632410b3ce7d9e597d4d055e0ae. Final PR source 09f8ddd passed CI46258136260 before merge. [Post-merge CI46260741122](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/46260741122) passed the complete unit/PostgreSQL/Chromium suites, 84 fresh migrations, strict TypeScript/lint, both production builds and 250 API/documentation contracts. The merged file tree exactly matches the tested final PR source.
 
 The earlier complete PR verification covered 1,229 tests (358 unit, 806 PostgreSQL, 65 Chromium); all corresponding merged-main steps passed again. Completed job/step results were inspected directly. A separate full-log retrieval timed out, so no new merged-run timing is asserted. Fresh-browser local owner login/Finance access passed and Talha confirmed Finance opens in their browser. No implementation changes or additional financial tests were required for this handoff. Current report/progress records supersede the historical pending-CI/merge paragraphs above. Actual company-policy/accounting review and future hosted setup remain pending.
+
+
+## Sign-in usability — 2 December 2026
+
+The login password field now has a keyboard-accessible Show/Hide control so entered characters can be checked before signing in. It starts masked, preserves the value while switching, and masks again as soon as sign-in begins. The visibility button is disabled while the real request is pending and has an explicit button type, so revealing a password does not submit the form. The label remains Password and current-password autocomplete is retained.
+
+This is a frontend usability change in the shared LoginForm. Authentication providers, password rules, request headers/body, finance grants, fiscal settings and ledger behavior are unchanged. Company-specific settings remain pending; the work stays in the local demo. Existing demo credentials and data were retained, and no financial command was issued.
+
+Verification passed: 358 unit tests in 5.37s; seven focused Chromium tests in 11.1s including a new real login-to-Finance journey, existing anonymous/unselected/selected-role access and revocation, core accessibility and finance navigation/date checks; strict TypeScript and clean ESLint; normal production, Supabase-shaped configuration build and the separate retained-demo webpack build. The new browser case proves Enter toggles visibility without posting, exact entered characters survive toggles, the pending real sign-in request is masked/disabled, and the authenticated selected account can open Finance. The request is delayed for that pending-state observation and then continued to the actual backend; its authentication result is not mocked.
+
+The updated background demo separately passed owner sign-in and Finance access with its existing private password. At 1440px/360px, automated WCAG checks found zero violations and no horizontal page overflow. [Safe evidence](evidence/login-visibility.json) records the results; screenshots were captured with empty fields and visually inspected. The first manual axe harness used browser.newPage and was rejected because axe needs an explicit browser context; it was corrected to browser.newContext and rerun with the same assertions. Application behavior was not changed to bypass the check.
+
+Source is published separately on auth/login-visibility for review; fresh full CI and merge are separate gates. The existing merged main CI remains baseline evidence, not verification of this new control. No hosted deployment or real company configuration was performed.
+
+![Mobile login with Show password control and empty fields](evidence/login-visibility-360.png)
+
+![Desktop login with Show password control and empty fields](evidence/login-visibility-1440.png)

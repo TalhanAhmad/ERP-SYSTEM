@@ -1,6 +1,8 @@
 # Finance progress
 
-Updated 30 November 2026 (Asia/Karachi). Engineering acceptance remains separate from the original ERP/learning roadmap; no effort hours asserted.
+Updated 2 December 2026 (Asia/Karachi). Engineering acceptance remains separate from the original ERP/learning roadmap; no effort hours asserted.
+Local demo follow-up: keyboard-accessible login password visibility is implemented on auth/login-visibility. It preserves entered characters, avoids accidental submission and masks while signing in. 358 units, 7 focused browser cases, types/lint, both build modes and real desktop/mobile demo sign-in/Finance access passed. [Evidence/report](review/usability-review.md) records the checks. Source publication/fresh CI and merge are separate; company finance choices remain pending.
+
 Usability follow-up complete and merged through [PR #10](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/10), commit cb8583a. [Post-merge CI](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/46260741122) passed all required verification, and the merged tree matches the tested final PR source. Compact grouped/searchable navigation retains all 50 destinations, Finance overview exposes every module, statement dates are preserved and local build tracing has a bounded startup budget. Fresh-browser owner sign-in and Finance access passed on 30 November; Talha also confirmed Finance opens in their browser. [Review and evidence](review/usability-review.md) record the engineering handoff. Actual company settings/accounting review and any future hosted finance setup remain pending.
 
 
