@@ -1,0 +1,25 @@
+{
+  "checkedOn": "2026-12-02",
+  "timezone": "Asia/Karachi",
+  "scope": "ACTUAL_LOCAL_SYNTHETIC_DEMO",
+  "layouts": [
+    {
+      "width": 1440,
+      "http": 200,
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 360,
+      "http": 200,
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false
+    }
+  ],
+  "keyboardToggle": "passed",
+  "passwordPreserved": true,
+  "ownerLogin": "passed",
+  "financeAccess": "passed",
+  "passwordReset": false,
+  "financialMutation": false
+}

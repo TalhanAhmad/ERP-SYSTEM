@@ -467,6 +467,21 @@ tr:last-child td {
   width: 100%;
   margin-top: 22px;
 }
+.password-control {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  margin-top: 7px;
+}
+.password-control input {
+  flex: 1;
+  min-width: 0;
+}
+.auth-form .password-control button {
+  width: auto;
+  min-width: 80px;
+  margin-top: 0;
+}
 .stack {
   display: grid;
   gap: 14px;

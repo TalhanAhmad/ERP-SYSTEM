@@ -1,6 +1,8 @@
 # Encova Workspace progress
 
-Last updated: 2026-11-30 (Asia/Karachi)
+Last updated: 2026-12-04 (Asia/Karachi)
+Local demo follow-up: login password visibility is implemented and fully verified in [PR #11](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/11). [CI46861005675](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/46861005675) passed on ed68c80 with all 1,230 tests (358 unit, 806 PostgreSQL, 66 Chromium), 84 migrations, types/lint, both builds and 250 API/doc contracts. The current local login returned200 with Show password present. [Evidence/report](finance/review/usability-review.md) separates the full CI from the earlier targeted checks. The PR is prepared for review and remains unmerged; the report-only follow-up has separate CI. Company finance choices remain pending.
+
 Usability follow-up complete and merged through [PR #10](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/10), commit cb8583a. [Post-merge CI](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/46260741122) passed all required verification, and the merged tree matches the tested final PR source. Compact grouped/searchable navigation retains all 50 destinations, Finance overview exposes every module, statement dates are preserved and local build tracing has a bounded startup budget. Fresh-browser owner sign-in and Finance access passed on 30 November; Talha also confirmed Finance opens in their browser. [Review and evidence](finance/review/usability-review.md) record the engineering handoff. Actual company settings/accounting review and any future hosted finance setup remain pending.
 
 

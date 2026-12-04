@@ -1,6 +1,6 @@
 "use client";
 import { MIN_PASSWORD_LENGTH } from "@/lib/auth/password-policy";
-import { useState } from "react";
+import { useId, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { accountAction } from "@/lib/auth/client";
@@ -8,12 +8,15 @@ export function LoginForm() {
   const router = useRouter();
   const [error, setError] = useState("");
   const [pending, setPending] = useState(false);
+  const [showPassword, setShowPassword] = useState(false);
+  const passwordId = useId();
   return (
     <form
       onSubmit={async (event) => {
         event.preventDefault();
         setPending(true);
         setError("");
+        setShowPassword(false);
         try {
           const form = new FormData(event.currentTarget);
           await accountAction("sign-in", {
@@ -43,16 +46,26 @@ export function LoginForm() {
           required
         />
       </label>
-      <label>
-        Password
+      <label htmlFor={passwordId}>Password</label>
+      <div className="password-control">
         <input
+          id={passwordId}
           name="password"
-          type="password"
+          type={showPassword ? "text" : "password"}
           autoComplete="current-password"
           required
           minLength={MIN_PASSWORD_LENGTH}
         />
-      </label>
+        <button
+          type="button"
+          aria-controls={passwordId}
+          aria-label={showPassword ? "Hide password" : "Show password"}
+          disabled={pending}
+          onClick={() => setShowPassword((shown) => !shown)}
+        >
+          {showPassword ? "Hide" : "Show"}
+        </button>
+      </div>
       {error && (
         <p className="error" role="alert">
           {error}

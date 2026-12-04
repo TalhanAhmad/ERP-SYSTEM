@@ -19,6 +19,8 @@ Open http://localhost:49278/login on this Mac. Use finance.owner@example.test fo
 | finance.lead@example.test | Team Lead; finance denied |
 | finance.member@example.test | Member; finance denied |
 
+The local login now includes Show/Hide beside Password. Visibility starts masked, can be toggled with the keyboard and resets when sign-in starts. This new usability control is on auth/login-visibility and is not yet merged; existing demo credentials are retained.
+
 The amber demo notice identifies synthetic January 2020 books. Authorized finance navigation includes shortcuts for January 2020 trial balance, profit and loss, and balance sheet. Current-date reports may show no movements because the example transactions are dated January 2020. Report exports are REVIEW copies; incomplete company readiness correctly blocks FINAL issuance.
 
 ## Start, verify and stop
