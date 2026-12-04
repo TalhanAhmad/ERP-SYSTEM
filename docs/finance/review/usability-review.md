@@ -1,4 +1,4 @@
-# Finance usability review — updated 2 December 2026
+# Finance usability review — updated 4 December 2026
 
 Current status: [PR #10](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/10) is merged at cb8583a and [post-merge CI](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/46260741122) passed. Talha confirmed Finance access on 30 November. The dated sections below retain earlier publication states.
 
@@ -90,3 +90,10 @@ Source is published separately on auth/login-visibility for review; fresh full C
 ![Mobile login with Show password control and empty fields](evidence/login-visibility-360.png)
 
 ![Desktop login with Show password control and empty fields](evidence/login-visibility-1440.png)
+
+
+## Login verification complete — 4 December 2026
+
+[Full CI46861005675](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/46861005675) passed on exact feature source ed68c8065cf2b3532f54b4b4b7ef2256c3a2ce03: 358 unit + 806 PostgreSQL + 66 Chromium tests (1,230 total), 84 fresh migrations, strict TypeScript/lint,both production build modes and 250 API/documentation contracts. The complete job/step results and actual test-count log lines were inspected. These full-suite checks are separate from the seven targeted local browser cases above and are not added together.
+
+[PR #11](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/11) is prepared for review; merge remains pending. The local login returned HTTP 200 and its served HTML includes the Show password control. No source,policy,credential or financial-data change was required for this verification pass; the last real owner sign-in/Finance journey remains the passing 2 December check. This report-only follow-up has its own CI after publication; the completed application verification applies to ed68c80. Company fiscal choices and any future hosted setup remain pending.
