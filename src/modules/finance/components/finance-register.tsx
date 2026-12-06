@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { env } from "@/server/env";
 import { DetailDrawerLink } from "./detail-drawer";
+import { ResetFinanceFiltersLink } from "./reset-filters-link";
 export function FinanceRegister({
   label,
   columns,
@@ -34,6 +35,9 @@ export function FinanceRegister({
   return (
     <section className="panel" aria-label={label + " register"}>
       {children}
+      <div className="form-actions">
+        <ResetFinanceFiltersLink />
+      </div>
       <p>
         {total} matching {plural} · Page {page} of {pages}
       </p>
@@ -80,8 +84,8 @@ export function FinanceRegister({
       </div>
       {!rows.length && (
         <p>
-          No records match this view. Clear filters or create a record if you
-          have permission.
+          No records match this view. Use Reset filters to return to the default
+          view, or create a record if you have permission.
         </p>
       )}
       <nav aria-label={label + " pagination"} className="form-actions">
