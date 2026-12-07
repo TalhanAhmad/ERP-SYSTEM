@@ -94,7 +94,7 @@ Source is published separately on auth/login-visibility for review; fresh full C
 
 ## Login verification complete — 4 December 2026
 
-[Full CI46861005675](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/46861005675) passed on exact feature source ed68c8065cf2b3532f54b4b4b7ef2256c3a2ce03: 358 unit + 806 PostgreSQL + 66 Chromium tests (1,230 total), 84 fresh migrations, strict TypeScript/lint,both production build modes and 250 API/documentation contracts. The complete job/step results and actual test-count log lines were inspected. These full-suite checks are separate from the seven targeted local browser cases above and are not added together.
+[Full CI46861005675](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/46861005675) passed on exact feature source ed68c8065cf2b3532f54b4b4b7ef2256c3a2ce03: 358 unit + 806 PostgreSQL + 66 Chromium tests (1,230 total), 84 fresh migrations, strict TypeScript/lint, both production build modes and 250 API/documentation contracts. The complete job/step results and actual test-count log lines were inspected. These full-suite checks are separate from the seven targeted local browser cases above and are not added together.
 
 [PR #11](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/11) is prepared for review; merge remains pending. The local login returned HTTP 200 and its served HTML includes the Show password control. No source,policy,credential or financial-data change was required for this verification pass; the last real owner sign-in/Finance journey remains the passing 2 December check. This report-only follow-up has its own CI after publication; the completed application verification applies to ed68c80. Company fiscal choices and any future hosted setup remain pending.
 
@@ -112,3 +112,10 @@ The retained local demo separately passed six read-only checks: Journals, Invoic
 Source is on finance/register-reset for review; fresh full CI and merge remain separate. Earlier merged CI is baseline evidence, not a substitute for new-source CI. No production deployment, provider change, fiscal-year guess or real company configuration occurred.
 
 ![Mobile empty invoice view with a direct Reset filters action](evidence/register-reset-empty-mobile.png)
+
+
+## Register-reset verification complete — 7 December 2026
+
+[Full CI47692499380](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/47692499380) passed on exact application source cfbac945a4c83105f8bc5f809c0b47af884f52a2: 358 unit + 806 PostgreSQL + 67 Chromium tests (1,231 total), 84 fresh migrations, strict TypeScript/lint, both production build modes and 250 API/documentation contracts. Completed steps and actual test-count lines were inspected. These complete-suite checks are separate from the eight targeted local cases; they are not added together.
+
+[PR #12](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/12) is prepared for review and remains unmerged. The background demo login returned HTTP 200. No application change,restart,credential reset,reseed or financial mutation was needed for this verification pass. This report-only follow-up has separate CI after publication; successful application verification applies to cfbac94. Company-specific finance choices remain pending.
