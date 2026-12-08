@@ -32,6 +32,7 @@ for (const [username, role] of [
   ["e2e.finance.third", "SUPER_ADMIN"],
   ["e2e.finance.setup", "SUPER_ADMIN"],
   ["e2e.finance.ledger", "SUPER_ADMIN"],
+  ["e2e.finance.filters", "SUPER_ADMIN"],
   ["e2e.finance.writer", "SUPER_ADMIN"],
   ["e2e.finance.masters", "SUPER_ADMIN"],
   ["e2e.finance.files", "SUPER_ADMIN"],

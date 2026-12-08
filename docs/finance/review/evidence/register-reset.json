@@ -1,0 +1,75 @@
+{
+  "checkedOn": "2026-12-07",
+  "timezone": "Asia/Karachi",
+  "scope": "ACTUAL_LOCAL_DEMO_READ_ONLY_RECOVERY",
+  "checks": [
+    {
+      "width": 1440,
+      "route": "/finance/journals",
+      "emptyViewRecovered": true,
+      "queryCleared": true,
+      "unsavedFieldCleared": true,
+      "defaultStateRestored": true,
+      "datesCleared": true,
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/finance/invoices",
+      "emptyViewRecovered": true,
+      "queryCleared": true,
+      "unsavedFieldCleared": true,
+      "defaultStateRestored": true,
+      "datesCleared": true,
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/finance/bills",
+      "emptyViewRecovered": true,
+      "queryCleared": true,
+      "unsavedFieldCleared": true,
+      "defaultStateRestored": true,
+      "datesCleared": true,
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 360,
+      "route": "/finance/journals",
+      "emptyViewRecovered": true,
+      "queryCleared": true,
+      "unsavedFieldCleared": true,
+      "defaultStateRestored": true,
+      "datesCleared": true,
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 360,
+      "route": "/finance/invoices",
+      "emptyViewRecovered": true,
+      "queryCleared": true,
+      "unsavedFieldCleared": true,
+      "defaultStateRestored": true,
+      "datesCleared": true,
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 360,
+      "route": "/finance/bills",
+      "emptyViewRecovered": true,
+      "queryCleared": true,
+      "unsavedFieldCleared": true,
+      "defaultStateRestored": true,
+      "datesCleared": true,
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false
+    }
+  ],
+  "financialMutationRequests": 0,
+  "credentialReset": false
+}

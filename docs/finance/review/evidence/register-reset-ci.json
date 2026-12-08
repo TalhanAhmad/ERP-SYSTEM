@@ -1,0 +1,23 @@
+{
+  "observedOn": "2026-12-07",
+  "timezone": "Asia/Karachi",
+  "pr": 12,
+  "verifiedApplicationSource": "cfbac945a4c83105f8bc5f809c0b47af884f52a2",
+  "run": "https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/47692499380",
+  "conclusion": "success",
+  "tests": {
+    "unit": 358,
+    "postgresql": 806,
+    "chromium": 67,
+    "total": 1231
+  },
+  "freshMigrations": 84,
+  "typecheck": "passed",
+  "lint": "passed",
+  "normalBuild": "passed",
+  "supabaseShapedBuild": "passed",
+  "apiPaths": 250,
+  "localLoginHTTP": 200,
+  "newApplicationChanges": false,
+  "merge": "pending"
+}

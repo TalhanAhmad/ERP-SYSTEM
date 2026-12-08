@@ -19,7 +19,9 @@ Open http://localhost:49278/login on this Mac. Use finance.owner@example.test fo
 | finance.lead@example.test | Team Lead; finance denied |
 | finance.member@example.test | Member; finance denied |
 
-The local login now includes Show/Hide beside Password. Visibility starts masked, can be toggled with the keyboard and resets when sign-in starts. This new usability control is on auth/login-visibility and is not yet merged; existing demo credentials are retained.
+The local login now includes Show/Hide beside Password. Visibility starts masked, can be toggled with the keyboard and resets when sign-in starts. This control is merged through PR #11 at 8178084; existing demo credentials are retained.
+
+Finance registers now also offer Reset filters to recover the default view after an empty search or date/state filter. It resets the view without changing records. This follow-up is available in the running local preview on finance/register-reset and is not yet merged.
 
 The amber demo notice identifies synthetic January 2020 books. Authorized finance navigation includes shortcuts for January 2020 trial balance, profit and loss, and balance sheet. Current-date reports may show no movements because the example transactions are dated January 2020. Report exports are REVIEW copies; incomplete company readiness correctly blocks FINAL issuance.
 

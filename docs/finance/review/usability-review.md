@@ -1,4 +1,4 @@
-# Finance usability review — updated 4 December 2026
+# Finance usability review — updated 7 December 2026
 
 Current status: [PR #10](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/10) is merged at cb8583a and [post-merge CI](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/46260741122) passed. Talha confirmed Finance access on 30 November. The dated sections below retain earlier publication states.
 
@@ -94,6 +94,28 @@ Source is published separately on auth/login-visibility for review; fresh full C
 
 ## Login verification complete — 4 December 2026
 
-[Full CI46861005675](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/46861005675) passed on exact feature source ed68c8065cf2b3532f54b4b4b7ef2256c3a2ce03: 358 unit + 806 PostgreSQL + 66 Chromium tests (1,230 total), 84 fresh migrations, strict TypeScript/lint,both production build modes and 250 API/documentation contracts. The complete job/step results and actual test-count log lines were inspected. These full-suite checks are separate from the seven targeted local browser cases above and are not added together.
+[Full CI46861005675](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/46861005675) passed on exact feature source ed68c8065cf2b3532f54b4b4b7ef2256c3a2ce03: 358 unit + 806 PostgreSQL + 66 Chromium tests (1,230 total), 84 fresh migrations, strict TypeScript/lint, both production build modes and 250 API/documentation contracts. The complete job/step results and actual test-count log lines were inspected. These full-suite checks are separate from the seven targeted local browser cases above and are not added together.
 
 [PR #11](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/11) is prepared for review; merge remains pending. The local login returned HTTP 200 and its served HTML includes the Show password control. No source,policy,credential or financial-data change was required for this verification pass; the last real owner sign-in/Finance journey remains the passing 2 December check. This report-only follow-up has its own CI after publication; the completed application verification applies to ed68c80. Company fiscal choices and any future hosted setup remain pending.
+
+
+## Practical register recovery — 7 December 2026
+
+Finance registers previously told users with an empty view to clear filters but did not provide a reset action. The shared register now includes Reset filters. It reloads the current register without query parameters, restoring existing defaults for search, state, dates, sorting, page size and pagination. A fresh document also clears unsaved edits in uncontrolled filter inputs. The empty-view message points directly to that action.
+
+The reset is a keyboard-accessible link outside the filter form and performs navigation only. It does not create, edit, post or delete financial records and does not change the existing default-filter policy. The shared component is used by invoice, bill, journal, account, period, asset and other finance lists. Existing role/finance access checks still run on the requested page. Company fiscal/tax/cutover choices remain pending.
+
+Verification passed: 358 units in 5.89s; eight focused Chromium cases in 24.0s; strict TypeScript and clean lint; normal, Supabase-shaped configuration and separate demo production builds. The new self-contained browser case provisions a dedicated synthetic actor and an ordinary unposted 0.01 draft through the existing checked commands, searches into an empty view, changes pagination and an unsaved field, then activates Reset filters by keyboard. It verifies the URL and all default controls, nonempty default results, the unchanged DRAFT source and unchanged journal-entry count. The test retains its unposted fixture as VOIDED through the normal command. Existing posting/reversal/drawer, denial/revocation, navigation/date and accessibility cases passed too; their test-database postings are distinct from the reset case's no-posting assertion.
+
+The retained local demo separately passed six read-only checks: Journals, Invoices and Bills at 1440px/360px, with recovered empty views, cleared query/unsaved fields, restored default state/dates, zero automated accessibility violations and no horizontal page overflow. No financial mutation request was issued. [Safe evidence](evidence/register-reset.json) records every check. The empty-view screenshot was inspected and contains no account password or record-row data. Existing demo accounts/books were retained and the detached server remains running.
+
+Source is on finance/register-reset for review; fresh full CI and merge remain separate. Earlier merged CI is baseline evidence, not a substitute for new-source CI. No production deployment, provider change, fiscal-year guess or real company configuration occurred.
+
+![Mobile empty invoice view with a direct Reset filters action](evidence/register-reset-empty-mobile.png)
+
+
+## Register-reset verification complete — 7 December 2026
+
+[Full CI47692499380](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/47692499380) passed on exact application source cfbac945a4c83105f8bc5f809c0b47af884f52a2: 358 unit + 806 PostgreSQL + 67 Chromium tests (1,231 total), 84 fresh migrations, strict TypeScript/lint, both production build modes and 250 API/documentation contracts. Completed steps and actual test-count lines were inspected. These complete-suite checks are separate from the eight targeted local cases; they are not added together.
+
+[PR #12](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/12) is prepared for review and remains unmerged. The background demo login returned HTTP 200. No application change,restart,credential reset,reseed or financial mutation was needed for this verification pass. This report-only follow-up has separate CI after publication; successful application verification applies to cfbac94. Company-specific finance choices remain pending.
