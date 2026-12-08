@@ -1,6 +1,6 @@
-# Finance usability review — updated 7 December 2026
+# Finance usability review — updated 8 December 2026
 
-Current status: [PR #10](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/10) is merged at cb8583a and [post-merge CI](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/46260741122) passed. Talha confirmed Finance access on 30 November. The dated sections below retain earlier publication states.
+Current status: [PR #12](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/12) is merged at d4989c7 after final-head [CI47826228734](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/47826228734) passed. The merged tree exactly matches the tested final PR source 00d46ed. The new daily-shortcut change below is a separate local-demo follow-up on finance/daily-shortcuts. Earlier dated sections retain their original publication states. Talha confirmed Finance access on 30 November.
 
 Talha selected a review of the local finance screens and fixes for observed usability issues. Hosting stays local. The review covers the finance landing page, profit and loss, invoices/register, new invoice, new bill, new journal and report export form on desktop and mobile.
 
@@ -119,3 +119,24 @@ Source is on finance/register-reset for review; fresh full CI and merge remain s
 [Full CI47692499380](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/47692499380) passed on exact application source cfbac945a4c83105f8bc5f809c0b47af884f52a2: 358 unit + 806 PostgreSQL + 67 Chromium tests (1,231 total), 84 fresh migrations, strict TypeScript/lint, both production build modes and 250 API/documentation contracts. Completed steps and actual test-count lines were inspected. These complete-suite checks are separate from the eight targeted local cases; they are not added together.
 
 [PR #12](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/12) is prepared for review and remains unmerged. The background demo login returned HTTP 200. No application change,restart,credential reset,reseed or financial mutation was needed for this verification pass. This report-only follow-up has separate CI after publication; successful application verification applies to cfbac94. Company-specific finance choices remain pending.
+
+
+## Merge and direct daily tasks — 8 December 2026
+
+Merged PR #12 at d4989c796647e6fac5f57f582ba060fa440ffc15 on 8 December at 17:02:15 Pakistan time and fast-forwarded local main. The final PR head 00d46ed3724915cc327604852a556c8c28126d47 passed CI47826228734; the merged source tree is identical. The earlier implementation's complete CI47692499380 recorded 358 unit, 806 PostgreSQL and 67 Chromium tests (1,231 distinct tests). Post-merge main CI48055555505 is tracked separately from the new feature.
+
+Continued with a practical local improvement: Finance overview now has Start a finance task, with New invoice draft, Record client receipt, New bill draft and Record supplier payment. Each opens the existing draft form directly; preparing or posting still uses its existing validation, current-password and authorization checks. The grouped directory remains available. Links support keyboard use, avoid automatic prefetch and stack at narrow widths.
+
+The change affects the overview, scoped card styles and one real browser journey. It adds no API, migration, accounting calculation or company policy. Access remains selected active Super Admin finance access; these links do not grant finance access or issue financial commands.
+
+Local verification: 358 unit tests passed (5.54 seconds), and 10 focused Chromium tests passed (23.3 seconds). The new journey opens all four forms with Enter at 1280px and 360px, verifies the required current-password field and records zero financial mutation requests. Existing anonymous/unselected/selected/revocation, invoice, bill, receipt and supplier-payment flows, searchable navigation and statement-cutoff checks passed. Overview accessibility scans had zero WCAG violations and no horizontal page overflow at both widths. Strict TypeScript, clean ESLint, normal and Supabase-shaped production builds passed. The dedicated test cluster was stopped after checks; its retained data is separate from the finance demo.
+
+Stopped only the owned demo, rebuilt its separate application copy and restarted it detached from the tool session with retained identities/books. All eight actual local owner journeys at 1440px and 360px passed: correct forms, keyboard activation, current-password controls, zero overview accessibility violations, no horizontal overflow and zero financial mutation requests. No credential reset or reseed occurred. The local demo remains running at http://localhost:49278/login. Inspected both cropped screenshots, which contain no credentials or financial record rows. [Actual demo evidence](evidence/daily-shortcuts-demo.json), [verification summary](evidence/daily-shortcuts-verification.json) and [PR12 merge evidence](evidence/register-reset-merge.json) separate the runs.
+
+![Four finance task shortcuts on desktop](evidence/daily-shortcuts-desktop.png)
+
+![Four finance task shortcuts on mobile](evidence/daily-shortcuts-mobile.png)
+
+Updated progress, the local guide and five current Word reports, retaining historical evidence. API/documentation links, Word package/XML/relationships, configured private-value checks and whitespace checks precede commit and push.
+
+Fresh CI for this new source and review/merge remain separate publication steps. Actual company accounting/policy acceptance and any hosted finance setup remain pending; no real fiscal settings, company data or cloud resources were changed.
