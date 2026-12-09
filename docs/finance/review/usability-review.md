@@ -1,6 +1,6 @@
-# Finance usability review — updated 8 December 2026
+# Finance usability review — updated 9 December 2026
 
-Current status: [PR #12](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/12) is merged at d4989c7 after final-head [CI47826228734](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/47826228734) passed. The merged tree exactly matches the tested final PR source 00d46ed. The new daily-shortcut change below is a separate local-demo follow-up on finance/daily-shortcuts. Earlier dated sections retain their original publication states. Talha confirmed Finance access on 30 November.
+Current status: [PR #13](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/13) is ready for review after [full CI48057387932](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/48057387932) passed on application source 3000fdb. All 1,232 tests and required build/documentation checks passed. Merge remains pending. PR12 is merged and its post-merge main CI passed. Earlier dated sections retain their original publication states. Talha confirmed Finance access on 30 November.
 
 Talha selected a review of the local finance screens and fixes for observed usability issues. Hosting stays local. The review covers the finance landing page, profit and loss, invoices/register, new invoice, new bill, new journal and report export form on desktop and mobile.
 
@@ -140,3 +140,12 @@ Stopped only the owned demo, rebuilt its separate application copy and restarted
 Updated progress, the local guide and five current Word reports, retaining historical evidence. API/documentation links, Word package/XML/relationships, configured private-value checks and whitespace checks precede commit and push.
 
 Fresh CI for this new source and review/merge remain separate publication steps. Actual company accounting/policy acceptance and any hosted finance setup remain pending; no real fiscal settings, company data or cloud resources were changed.
+
+
+## Daily-shortcut verification complete — 9 December 2026
+
+[Full CI48057387932](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/48057387932) completed successfully on exact application source 3000fdbb87de4bb8c1a8ce84e239372f8e9edb2d: 358 unit + 806 PostgreSQL + 68 Chromium tests (1,232 distinct tests), 84 migrations, strict TypeScript, clean lint, normal and Supabase-shaped production builds and 250 API/documentation contracts. Completed steps and the actual test-count lines were inspected. The earlier 10-case local run and eight actual demo journeys are separate evidence, not added to that complete-suite total. [CI summary](evidence/daily-shortcuts-full-ci.json) records the verified source and checks.
+
+[PR #13](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/13) was mergeable with no failed checks and is now ready for review; it remains unmerged. PR12's post-merge [main CI48055555505](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/48055555505) also passed. The retained detached demo login returned HTTP 200 on 9 December. No application fix, restart, account reset, reseed or financial mutation was needed for this verification pass. The latest actual owner shortcut journeys remain the passing 8 December run rather than a claim that they were repeated today.
+
+Updated current progress, demo guide, safe verification evidence, work log and five current Word reports. Documentation/API links, Word package/XML/relationships, configured private-value and whitespace checks precede commit/push. This report-only follow-up has its own new CI; complete application verification above applies to 3000fdb. Actual company accounting/policy acceptance and any future hosted finance setup remain pending under the local-only scope.

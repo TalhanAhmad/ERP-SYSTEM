@@ -745,3 +745,12 @@ Started only the dedicated local test cluster, confirmed84 migrations against ex
 Staged source for the isolated copy, stopped only the owned demo and launched its rebuilt app detached with private log output. The separate webpack build/readiness passed. Eight actual owner shortcut journeys at1440px/360px passed with retained credentials,visible current-password controls,zero overview WCAG violations,no horizontal page overflow and zero financial mutation requests. Inspected two safe cropped screenshots. No reseed,password reset or demo posting occurred; the local URL remains http://localhost:49278/login.
 
 Recorded safe JSON/screenshots, corrected current PR12 merge status in progress/guides and refreshed five current Word reports.250 API/documentation contracts,Word package/XML/relationships,configured private-value and whitespace checks precede Git publication. New-source CI and review/merge are separate from PR12's verified history. Actual company accounting/policy acceptance and hosted finance setup remain pending under the owner's local-only choice.
+
+
+## 364 — Complete daily-shortcut CI verified and PR13 prepared for review — 9 December 2026
+
+Continued on clean pushed finance/daily-shortcuts at 3000fdbb87de4bb8c1a8ce84e239372f8e9edb2d. PR13's exact head matched; inspected CI48057387932 metadata, every completed check and actual log count lines:358 unit,806 PostgreSQL,68 Chromium (1,232 distinct tests),84 migrations,strict TypeScript/clean lint,both normal/Supabase-shaped builds and250 API/documentation contracts passed. Earlier10-case local and8-demo journey evidence was not added again. PR12 post-merge main CI48055555505 also completed successfully.
+
+The retained background demo login returnedHTTP200. No application fix,rebuild,credential reset,reseed or financial command was needed; actual owner shortcut journeys remain the passing8December evidence. PR13 was mergeable with no failed checks and was marked ready for review, without merging it. Recorded safe full-CI/source/health evidence, updated current progress/demo/usability guides and five current Word reports.250 API/doc links,Word package/XML/relationships,configured private-value and whitespace checks precede publication. This documentation-only follow-up is committed/pushed to the existing PR with independent fresh CI; verified application checks apply to3000fdb.
+
+Merge, actual company accounting/policy acceptance and hosted finance setup remain pending. Local-only scope, existing accounts/books and the Vercel deployment are unchanged.
