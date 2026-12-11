@@ -11,7 +11,9 @@ test("journal draft edit, confirmed post, dated reversal, batch void and accessi
   const base = String(test.info().project.use.baseURL),
     fixture = await financeFixture(page, base, "e2e.finance.ledger"),
     prefix = "B09." + crypto.randomUUID().slice(0, 7).toUpperCase();
-  const writerContext = await browser.newContext(),
+  const writerContext = await browser.newContext({
+      timezoneId: "America/Los_Angeles",
+    }),
     writer = await writerContext.newPage();
   const authorize = async (
     form: ReturnType<typeof page.locator>,
@@ -41,6 +43,17 @@ test("journal draft edit, confirmed post, dated reversal, batch void and accessi
       ),
       period = await fixture.historicalPeriod(prefix + " period");
     await login(writer, "e2e.finance.writer@example.test");
+    await writer.goto(
+      "/finance/periods?q=" + encodeURIComponent(prefix + " period"),
+    );
+    await writer
+      .getByRole("link", { name: prefix + " period", exact: true })
+      .click();
+    const periodDates = writer.getByRole("dialog").locator("dd time");
+    await expect(periodDates).toHaveText([period.start, period.end]);
+    await expect(periodDates.nth(0)).toHaveAttribute("datetime", period.start);
+    await expect(periodDates.nth(1)).toHaveAttribute("datetime", period.end);
+    await writer.keyboard.press("Escape");
     await writer.goto("/finance/journals/new");
     const create = writer
       .getByRole("region", { name: "Create journal draft", exact: true })
@@ -82,6 +95,11 @@ test("journal draft edit, confirmed post, dated reversal, batch void and accessi
       .getByRole("link", { name: prefix + ".EDIT", exact: true })
       .click();
     const draftDrawer = writer.getByRole("dialog");
+    await expect(draftDrawer.locator("dd time")).toHaveText(period.start);
+    await expect(draftDrawer.locator("dd time")).toHaveAttribute(
+      "datetime",
+      period.start,
+    );
     await draftDrawer
       .getByRole("button", { name: "Edit draft", exact: true })
       .click();

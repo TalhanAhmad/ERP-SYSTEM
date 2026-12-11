@@ -2,6 +2,69 @@ import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { login } from "./helpers";
 
+test("daily shortcuts open the protected draft forms without creating transactions", async ({
+  page,
+}) => {
+  await login(page, "e2e.finance@example.test");
+  const financialWrites: string[] = [];
+  page.on("request", (request) => {
+    if (
+      request.url().includes("/api/v1/finance/") &&
+      !["GET", "HEAD", "OPTIONS"].includes(request.method())
+    )
+      financialWrites.push(
+        `${request.method()} ${new URL(request.url()).pathname}`,
+      );
+  });
+  const tasks = [
+    ["New invoice draft", "/finance/invoices/new", "New invoice draft"],
+    ["Record client receipt", "/finance/receipts/new", "New receipt draft"],
+    ["New bill draft", "/finance/bills/new", "New bill draft"],
+    [
+      "Record supplier payment",
+      "/finance/supplier-payments/new",
+      "New payment draft",
+    ],
+  ];
+  for (const width of [1280, 360]) {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto("/finance");
+    const shortcuts = page.getByRole("region", {
+      name: "Start a finance task",
+    });
+    await expect(shortcuts.getByRole("link")).toHaveCount(4);
+    expect(
+      (
+        await new AxeBuilder({ page })
+          .withTags(["wcag2a", "wcag2aa", "wcag21aa"])
+          .analyze()
+      ).violations,
+    ).toEqual([]);
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+    for (const [label, path, heading] of tasks) {
+      const shortcut = shortcuts.getByRole("link", {
+        name: new RegExp(`^${label}`),
+      });
+      await shortcut.focus();
+      await page.keyboard.press("Enter");
+      await expect(page).toHaveURL(new RegExp(`${path}$`));
+      await expect(
+        page.getByRole("heading", { name: heading, exact: true }),
+      ).toBeVisible();
+      await expect(
+        page.getByLabel("Current password", { exact: true }),
+      ).toBeVisible();
+      await page.goBack();
+      await expect(shortcuts).toBeVisible();
+    }
+  }
+  expect(financialWrites).toEqual([]);
+});
+
 test("finance directory and searchable navigation work on mobile with keyboard access", async ({
   page,
 }) => {

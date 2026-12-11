@@ -11,6 +11,29 @@ import {
 
 export const dynamic = "force-dynamic";
 
+const dailyTasks = [
+  {
+    label: "New invoice draft",
+    description: "Prepare an invoice for a client.",
+    href: "/finance/invoices/new",
+  },
+  {
+    label: "Record client receipt",
+    description: "Prepare a receipt for money received from a client.",
+    href: "/finance/receipts/new",
+  },
+  {
+    label: "New bill draft",
+    description: "Prepare a bill from a supplier.",
+    href: "/finance/bills/new",
+  },
+  {
+    label: "Record supplier payment",
+    description: "Prepare a payment to a supplier.",
+    href: "/finance/supplier-payments/new",
+  },
+];
+
 export default async function FinancePage() {
   try {
     requireFinanceEnabled();
@@ -26,6 +49,25 @@ export default async function FinancePage() {
       <p className="eyebrow">FINANCE · PKR</p>
       <h1>Finance overview</h1>
       <p>Find daily transactions, financial reports and accounting settings.</p>
+      <section aria-labelledby="finance-daily-title">
+        <h2 id="finance-daily-title">Start a finance task</h2>
+        <div className="finance-section-grid">
+          {dailyTasks.map((task) => (
+            <Link
+              className="finance-task-card"
+              key={task.href}
+              href={task.href}
+              prefetch={false}
+            >
+              <h3>
+                {task.label}
+                <span aria-hidden="true"> →</span>
+              </h3>
+              <p>{task.description}</p>
+            </Link>
+          ))}
+        </div>
+      </section>
       <div className="finance-section-grid">
         {financeSections.map((section) => (
           <section

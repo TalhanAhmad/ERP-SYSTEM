@@ -1,0 +1,20 @@
+{
+  "checkedOn": "2026-12-08",
+  "timezone": "Asia/Karachi",
+  "pr": "https://github.com/TalhanAhmad/ERP-SYSTEM/pull/12",
+  "state": "MERGED",
+  "mergedAtUTC": "2026-12-08T12:02:15Z",
+  "mergeCommit": "d4989c796647e6fac5f57f582ba060fa440ffc15",
+  "testedFinalHead": "00d46ed3724915cc327604852a556c8c28126d47",
+  "finalHeadCI": {
+    "run": 47826228734,
+    "conclusion": "SUCCESS"
+  },
+  "mergedTreeEqualsTestedFinalHead": true,
+  "mainCI": {
+    "run": 48055555505,
+    "status": "IN_PROGRESS_AT_CHECK"
+  },
+  "hosting": "LOCAL_ONLY",
+  "sourceBranchRetained": true
+}
