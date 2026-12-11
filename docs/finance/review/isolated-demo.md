@@ -25,6 +25,8 @@ Finance registers now also offer Reset filters to recover the default view after
 
 Finance overview also provides Start a finance task: New invoice draft, Record client receipt, New bill draft and Record supplier payment. Each opens its existing protected form without creating a transaction. This usability change is on finance/daily-shortcuts at 3000fdb. Full CI48057387932 passed all 1,232 tests and both build modes; PR #13 is ready for review and remains unmerged. The local login returned HTTP 200 on 9 December; the actual shortcut journeys were verified on 8 December.
 
+Record drawer summaries now show posting dates and inclusive period boundaries as calendar dates (YYYY-MM-DD), matching the register. History continues to show Pakistan time. This display-only follow-up is on the existing PR #13; fresh verification and publication details are in the usability review.
+
 The amber demo notice identifies synthetic January 2020 books. Authorized finance navigation includes shortcuts for January 2020 trial balance, profit and loss, and balance sheet. Current-date reports may show no movements because the example transactions are dated January 2020. Report exports are REVIEW copies; incomplete company readiness correctly blocks FINAL issuance.
 
 ## Start, verify and stop

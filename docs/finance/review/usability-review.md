@@ -1,6 +1,6 @@
-# Finance usability review — updated 9 December 2026
+# Finance usability review — updated 11 December 2026
 
-Current status: [PR #13](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/13) is ready for review after [full CI48057387932](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/48057387932) passed on application source 3000fdb. All 1,232 tests and required build/documentation checks passed. Merge remains pending. PR12 is merged and its post-merge main CI passed. Earlier dated sections retain their original publication states. Talha confirmed Finance access on 30 November.
+Current status: [PR #13](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/13) remains open and unmerged. Its previous head dd2c3ee passed [CI48334815093](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/48334815093). The new record-date display fix below has its own local checks and fresh CI pending; prior complete-suite success is not a substitute for this new source. Earlier dated sections retain their original publication states. Hosting stays local.
 
 Talha selected a review of the local finance screens and fixes for observed usability issues. Hosting stays local. The review covers the finance landing page, profit and loss, invoices/register, new invoice, new bill, new journal and report export form on desktop and mobile.
 
@@ -149,3 +149,20 @@ Fresh CI for this new source and review/merge remain separate publication steps.
 [PR #13](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/13) was mergeable with no failed checks and is now ready for review; it remains unmerged. PR12's post-merge [main CI48055555505](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/48055555505) also passed. The retained detached demo login returned HTTP 200 on 9 December. No application fix, restart, account reset, reseed or financial mutation was needed for this verification pass. The latest actual owner shortcut journeys remain the passing 8 December run rather than a claim that they were repeated today.
 
 Updated current progress, demo guide, safe verification evidence, work log and five current Word reports. Documentation/API links, Word package/XML/relationships, configured private-value and whitespace checks precede commit/push. This report-only follow-up has its own new CI; complete application verification above applies to 3000fdb. Actual company accounting/policy acceptance and any future hosted finance setup remain pending under the local-only scope.
+
+
+## Calendar dates in record drawers — 11 December 2026
+
+Continued on the clean pushed daily-shortcuts branch. The latest PR13 CI48334815093 completed successfully on dd2c3ee, and the detached local login returned HTTP 200. A read-only real owner review reproduced a usability issue in the journal drawer: Posting date displayed 2020-01-20T00:00:00.000Z, while the register and journal section used the calendar date. Period boundaries had the same raw timestamp presentation.
+
+The drawer Summary now displays postingDate, startDate and endDate as YYYY-MM-DD inside semantic time elements. It takes the calendar-date portion supplied by the existing API, matching the registers without a browser-local time conversion. This preserves the intended posting day when a browser is west of UTC. History timestamps continue to use the existing Pakistan-time formatter. No stored dates, API payloads, posting rules, money calculations or access permissions changed.
+
+Extended the existing real journal/browser journey: its writer browser now uses America/Los_Angeles and verifies both period boundaries and the journal posting date, including the time element's datetime value. It still exercises ordinary draft editing, posting/reversal, batch void, current-access denial, keyboard focus restoration and mobile accessibility. All 358 units passed in 5.43s and all 10 focused Chromium tests passed in 24.5s. Existing overview shortcuts, reset filters, report-cutoff/navigation, invoice/bill flows and finance access/revocation also passed. Strict TypeScript, clean lint and normal production build passed. The dedicated test cluster was stopped with its data retained.
+
+The Supabase-shaped production build and separate retained-demo webpack build also passed. Stopped/restarted only the owned demo with retained accounts/books and detached private logging. Eight actual owner drawer checks (journals and periods at 1440px/360px in Asia/Karachi and America/Los_Angeles) passed all 12 comparisons against the existing API's calendar dates, semantic datetime attributes, keyboard opening/focus restoration and automated WCAG scans. There were zero accessibility violations, no horizontal page overflow and zero financial mutation requests. No password reset or reseed occurred. The demo remains running at http://localhost:49278/login.
+
+[Actual demo evidence](evidence/drawer-dates-demo.json) and [local verification summary](evidence/drawer-dates-verification.json) record the separate runs. Inspected the safe cropped posting-date screenshot; it contains only a field label and a synthetic date. Updated current progress/demo guide, work log and five current Word reports. Documentation/API links, Word package/XML/relationships, configured private-value and whitespace checks precede publication.
+
+![Calendar posting date in the mobile drawer](evidence/drawer-posting-date-mobile.png)
+
+The new source is published to the existing PR13 with a rewritten description covering daily shortcuts and record dates. Fresh full CI and merge are tracked separately. The original 1,232-test complete-suite evidence remains tied to its recorded earlier source. Actual company accounting/policy acceptance and hosted finance setup remain pending; no company data import, billing change or production finance deployment occurred.
