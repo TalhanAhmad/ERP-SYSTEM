@@ -1,0 +1,36 @@
+{
+  "checkedOn": "2026-12-13",
+  "timezone": "Asia/Karachi",
+  "pr": "https://github.com/TalhanAhmad/ERP-SYSTEM/pull/13",
+  "verifiedApplicationHead": "636d377c91b98a3a6ef3a1f880eda21248618bde",
+  "ci": {
+    "run": 48753424893,
+    "url": "https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/48753424893",
+    "conclusion": "SUCCESS",
+    "allCompletedStepsSuccessful": true,
+    "countsObservedInLogs": {
+      "unit": 358,
+      "postgresqlIntegration": 806,
+      "chromium": 68,
+      "distinctTotal": 1232
+    },
+    "migrations": 84,
+    "typecheck": "PASS",
+    "lint": "PASS",
+    "normalProductionBuild": "PASS",
+    "supabaseShapedProductionBuild": "PASS",
+    "apiDocumentationPaths": 250
+  },
+  "prStateAtCheck": "OPEN_READY_FOR_REVIEW_MERGEABLE",
+  "mergePerformed": false,
+  "localDemo": {
+    "loginHTTPStatus": 200,
+    "lastActualOwnerDrawerChecks": "2026-12-11",
+    "restart": false,
+    "credentialReset": false,
+    "reseed": false,
+    "financialMutation": false
+  },
+  "reportOnlyFollowUpCI": "TRACKED_SEPARATELY_AFTER_PUSH",
+  "hosting": "LOCAL_ONLY"
+}

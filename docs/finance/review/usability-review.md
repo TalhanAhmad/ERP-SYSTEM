@@ -1,6 +1,6 @@
-# Finance usability review — updated 11 December 2026
+# Finance usability review — updated 13 December 2026
 
-Current status: [PR #13](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/13) remains open and unmerged. Its previous head dd2c3ee passed [CI48334815093](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/48334815093). The new record-date display fix below has its own local checks and fresh CI pending; prior complete-suite success is not a substitute for this new source. Earlier dated sections retain their original publication states. Hosting stays local.
+Current status: [PR #13](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/13) is ready for review and remains unmerged. [Full CI48753424893](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/48753424893) passed on application source 636d377, including all 1,232 tests and both production builds. The local login returned HTTP 200 on 13 December. The report-only follow-up has independent fresh CI after publication. Earlier dated sections retain their original publication states. Hosting stays local.
 
 Talha selected a review of the local finance screens and fixes for observed usability issues. Hosting stays local. The review covers the finance landing page, profit and loss, invoices/register, new invoice, new bill, new journal and report export form on desktop and mobile.
 
@@ -166,3 +166,12 @@ The Supabase-shaped production build and separate retained-demo webpack build al
 ![Calendar posting date in the mobile drawer](evidence/drawer-posting-date-mobile.png)
 
 The new source is published to the existing PR13 with a rewritten description covering daily shortcuts and record dates. Fresh full CI and merge are tracked separately. The original 1,232-test complete-suite evidence remains tied to its recorded earlier source. Actual company accounting/policy acceptance and hosted finance setup remain pending; no company data import, billing change or production finance deployment occurred.
+
+
+## Drawer-date verification complete — 13 December 2026
+
+[Full CI48753424893](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/48753424893) completed successfully on exact application source 636d377c91b98a3a6ef3a1f880eda21248618bde: 358 unit + 806 PostgreSQL + 68 Chromium tests (1,232 distinct tests), 84 migrations, strict TypeScript, clean lint, normal and Supabase-shaped production builds and 250 API/documentation contracts. Inspected the completed steps and actual test-count lines. The earlier 10-case local run and eight actual demo drawer checks are separate evidence and are not added to this complete-suite total. [Safe CI summary](evidence/drawer-dates-full-ci.json) records the verified source and checks.
+
+PR13's exact head matched the local pushed source. The PR is open, ready for review and mergeable, with no failed checks. The retained background demo login returned HTTP 200. No application fix, rebuild, account reset, reseed or financial mutation was needed for this verification pass. The actual owner drawer/time-zone checks remain the passing 11 December evidence, rather than a claim that they were repeated today.
+
+Updated current progress, local guide, safe CI/source/health evidence, work log and five current Word reports. Documentation/API links, Word package/XML/relationships, configured private-value and whitespace checks precede commit/push. This report-only follow-up has independent fresh CI; complete application verification above applies to 636d377. PR13 remains unmerged. Actual company accounting/policy acceptance and hosted finance setup remain pending under the local-only choice.
