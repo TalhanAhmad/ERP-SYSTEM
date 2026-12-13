@@ -1,0 +1,142 @@
+{
+  "checkedOn": "2026-12-11",
+  "timezone": "Asia/Karachi",
+  "scope": "ACTUAL_RETAINED_LOCAL_DEMO_READ_ONLY",
+  "before": {
+    "postingDateText": "2020-01-20T00:00:00.000Z",
+    "observedOn": "2026-12-11"
+  },
+  "checks": [
+    {
+      "timezoneId": "Asia/Karachi",
+      "width": 1440,
+      "route": "/finance/journals",
+      "calendarDateFields": [
+        "postingDate"
+      ],
+      "calendarDates": [
+        "2020-01-20"
+      ],
+      "semanticTimeElements": true,
+      "keyboardOpened": true,
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "timezoneId": "Asia/Karachi",
+      "width": 1440,
+      "route": "/finance/periods",
+      "calendarDateFields": [
+        "startDate",
+        "endDate"
+      ],
+      "calendarDates": [
+        "2020-01-01",
+        "2020-01-31"
+      ],
+      "semanticTimeElements": true,
+      "keyboardOpened": true,
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "timezoneId": "Asia/Karachi",
+      "width": 360,
+      "route": "/finance/journals",
+      "calendarDateFields": [
+        "postingDate"
+      ],
+      "calendarDates": [
+        "2020-01-20"
+      ],
+      "semanticTimeElements": true,
+      "keyboardOpened": true,
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "timezoneId": "Asia/Karachi",
+      "width": 360,
+      "route": "/finance/periods",
+      "calendarDateFields": [
+        "startDate",
+        "endDate"
+      ],
+      "calendarDates": [
+        "2020-01-01",
+        "2020-01-31"
+      ],
+      "semanticTimeElements": true,
+      "keyboardOpened": true,
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "timezoneId": "America/Los_Angeles",
+      "width": 1440,
+      "route": "/finance/journals",
+      "calendarDateFields": [
+        "postingDate"
+      ],
+      "calendarDates": [
+        "2020-01-20"
+      ],
+      "semanticTimeElements": true,
+      "keyboardOpened": true,
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "timezoneId": "America/Los_Angeles",
+      "width": 1440,
+      "route": "/finance/periods",
+      "calendarDateFields": [
+        "startDate",
+        "endDate"
+      ],
+      "calendarDates": [
+        "2020-01-01",
+        "2020-01-31"
+      ],
+      "semanticTimeElements": true,
+      "keyboardOpened": true,
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "timezoneId": "America/Los_Angeles",
+      "width": 360,
+      "route": "/finance/journals",
+      "calendarDateFields": [
+        "postingDate"
+      ],
+      "calendarDates": [
+        "2020-01-20"
+      ],
+      "semanticTimeElements": true,
+      "keyboardOpened": true,
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "timezoneId": "America/Los_Angeles",
+      "width": 360,
+      "route": "/finance/periods",
+      "calendarDateFields": [
+        "startDate",
+        "endDate"
+      ],
+      "calendarDates": [
+        "2020-01-01",
+        "2020-01-31"
+      ],
+      "semanticTimeElements": true,
+      "keyboardOpened": true,
+      "accessibilityViolations": 0,
+      "horizontalOverflow": false
+    }
+  ],
+  "financialMutationRequests": 0,
+  "credentialReset": false,
+  "reseed": false
+}

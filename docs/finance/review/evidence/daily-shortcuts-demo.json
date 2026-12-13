@@ -1,0 +1,74 @@
+{
+  "checkedOn": "2026-12-08",
+  "timezone": "Asia/Karachi",
+  "scope": "ACTUAL_LOCAL_DEMO_READ_ONLY_SHORTCUTS",
+  "checks": [
+    {
+      "width": 1440,
+      "route": "/finance/invoices/new",
+      "keyboardNavigation": true,
+      "currentPasswordVisible": true,
+      "overviewAccessibilityViolations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/finance/receipts/new",
+      "keyboardNavigation": true,
+      "currentPasswordVisible": true,
+      "overviewAccessibilityViolations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/finance/bills/new",
+      "keyboardNavigation": true,
+      "currentPasswordVisible": true,
+      "overviewAccessibilityViolations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/finance/supplier-payments/new",
+      "keyboardNavigation": true,
+      "currentPasswordVisible": true,
+      "overviewAccessibilityViolations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 360,
+      "route": "/finance/invoices/new",
+      "keyboardNavigation": true,
+      "currentPasswordVisible": true,
+      "overviewAccessibilityViolations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 360,
+      "route": "/finance/receipts/new",
+      "keyboardNavigation": true,
+      "currentPasswordVisible": true,
+      "overviewAccessibilityViolations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 360,
+      "route": "/finance/bills/new",
+      "keyboardNavigation": true,
+      "currentPasswordVisible": true,
+      "overviewAccessibilityViolations": 0,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 360,
+      "route": "/finance/supplier-payments/new",
+      "keyboardNavigation": true,
+      "currentPasswordVisible": true,
+      "overviewAccessibilityViolations": 0,
+      "horizontalOverflow": false
+    }
+  ],
+  "financialMutationRequests": 0,
+  "credentialReset": false,
+  "hosting": "LOCAL_ONLY"
+}

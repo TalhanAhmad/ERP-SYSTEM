@@ -1,0 +1,47 @@
+{
+  "checkedOn": "2026-12-08",
+  "timezone": "Asia/Karachi",
+  "branch": "finance/daily-shortcuts",
+  "baseMerge": "d4989c796647e6fac5f57f582ba060fa440ffc15",
+  "localChecks": {
+    "unit": {
+      "passed": 358,
+      "durationSeconds": 5.54
+    },
+    "focusedChromium": {
+      "passed": 10,
+      "durationSeconds": 23.3,
+      "files": [
+        "finance-access",
+        "finance-bills",
+        "finance-invoices",
+        "finance-receipts",
+        "finance-suppliers",
+        "finance-usability"
+      ]
+    },
+    "lint": "PASS",
+    "typecheck": "PASS",
+    "normalBuild": "PASS",
+    "supabaseShapedBuild": "PASS",
+    "isolatedDemoBuild": "PASS",
+    "migrationsConfirmed": 84,
+    "apiDocumentationPaths": 250
+  },
+  "demo": {
+    "shortcutJourneys": 8,
+    "widths": [
+      1440,
+      360
+    ],
+    "keyboardNavigation": "PASS",
+    "requiredCurrentPasswordField": "VISIBLE_ON_ALL_FOUR_FORMS",
+    "overviewAccessibilityViolations": 0,
+    "horizontalOverflow": false,
+    "financialMutationRequests": 0,
+    "credentialReset": false,
+    "reseed": false
+  },
+  "publication": "NEW_SOURCE_CI_AND_REVIEW_TRACKED_SEPARATELY",
+  "hosting": "LOCAL_ONLY"
+}

@@ -880,3 +880,7 @@ fieldset {
 .finance-section-card { margin: 0; }
 .finance-section-card p { color: var(--muted); line-height: 1.6; }
 .finance-section-card a { display: inline-flex; align-items: center; min-height: 40px; text-decoration: underline; text-underline-offset: 3px; }
+.finance-task-card { display: block; padding: 20px; background: white; border: 1px solid var(--line); border-radius: 12px; text-decoration: none; }
+.finance-task-card h3 { margin: 0; font-size: 16px; text-decoration: underline; text-underline-offset: 3px; }
+.finance-task-card p { margin: 10px 0 0; color: var(--muted); line-height: 1.6; }
+.finance-task-card:hover { border-color: var(--accent); }

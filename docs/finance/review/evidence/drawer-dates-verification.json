@@ -1,0 +1,61 @@
+{
+  "checkedOn": "2026-12-11",
+  "timezone": "Asia/Karachi",
+  "branch": "finance/daily-shortcuts",
+  "previousHead": "dd2c3ee75cb182f67b86f02efb87872de96eaf0f",
+  "previousHeadCI": {
+    "run": 48334815093,
+    "conclusion": "SUCCESS",
+    "scope": "PREVIOUS_SOURCE_ONLY"
+  },
+  "change": "SUMMARY_CALENDAR_DATES_FOR_POSTING_AND_PERIOD_BOUNDARIES",
+  "localChecks": {
+    "unit": {
+      "passed": 358,
+      "durationSeconds": 5.43
+    },
+    "focusedChromium": {
+      "passed": 10,
+      "durationSeconds": 24.5,
+      "files": [
+        "finance-access",
+        "finance-bills",
+        "finance-invoice-ui",
+        "finance-ledger",
+        "finance-register-reset",
+        "finance-usability"
+      ],
+      "dateRegressionTimezone": "America/Los_Angeles"
+    },
+    "lint": "PASS",
+    "typecheck": "PASS",
+    "normalBuild": "PASS",
+    "supabaseShapedBuild": "PASS",
+    "isolatedDemoBuild": "PASS",
+    "migrationsConfirmed": 84,
+    "apiDocumentationPaths": 250
+  },
+  "actualDemo": {
+    "drawers": 8,
+    "calendarDateComparisons": 12,
+    "timezones": [
+      "Asia/Karachi",
+      "America/Los_Angeles"
+    ],
+    "widths": [
+      1440,
+      360
+    ],
+    "dateValuesMatchExistingAPI": true,
+    "semanticTimeElements": true,
+    "keyboardAndFocus": "PASS",
+    "accessibilityViolations": 0,
+    "horizontalOverflow": false,
+    "financialMutationRequests": 0,
+    "credentialReset": false,
+    "reseed": false
+  },
+  "newSourceFullCI": "TRACKED_SEPARATELY_AFTER_PUSH",
+  "mergePerformed": false,
+  "hosting": "LOCAL_ONLY"
+}

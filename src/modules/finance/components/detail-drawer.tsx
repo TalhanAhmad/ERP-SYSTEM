@@ -244,7 +244,17 @@ export function DetailDrawerLink({
                   return typeof value === "string" && value ? (
                     <div key={key}>
                       <dt>{label}</dt>
-                      <dd>{value}</dd>
+                      <dd>
+                        {["postingDate", "startDate", "endDate"].includes(
+                          key,
+                        ) ? (
+                          <time dateTime={value.slice(0, 10)}>
+                            {value.slice(0, 10)}
+                          </time>
+                        ) : (
+                          value
+                        )}
+                      </dd>
                     </div>
                   ) : null;
                 })}
