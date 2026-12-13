@@ -1,6 +1,6 @@
 # Finance usability review — updated 13 December 2026
 
-Current status: [PR #13](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/13) is ready for review and remains unmerged. [Full CI48753424893](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/48753424893) passed on application source 636d377, including all 1,232 tests and both production builds. The local login returned HTTP 200 on 13 December. The report-only follow-up has independent fresh CI after publication. Earlier dated sections retain their original publication states. Hosting stays local.
+Current status: [PR #13](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/13) is merged at a24f9f1 after final-head [CI49093986707](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/49093986707) passed on ea98933. Local main is synced and the merged tree exactly matches that tested head. Post-merge main CI and the report-only follow-up are tracked independently. Earlier dated sections retain their original publication states. Hosting stays local.
 
 Talha selected a review of the local finance screens and fixes for observed usability issues. Hosting stays local. The review covers the finance landing page, profit and loss, invoices/register, new invoice, new bill, new journal and report export form on desktop and mobile.
 
@@ -175,3 +175,12 @@ The new source is published to the existing PR13 with a rewritten description co
 PR13's exact head matched the local pushed source. The PR is open, ready for review and mergeable, with no failed checks. The retained background demo login returned HTTP 200. No application fix, rebuild, account reset, reseed or financial mutation was needed for this verification pass. The actual owner drawer/time-zone checks remain the passing 11 December evidence, rather than a claim that they were repeated today.
 
 Updated current progress, local guide, safe CI/source/health evidence, work log and five current Word reports. Documentation/API links, Word package/XML/relationships, configured private-value and whitespace checks precede commit/push. This report-only follow-up has independent fresh CI; complete application verification above applies to 636d377. PR13 remains unmerged. Actual company accounting/policy acceptance and hosted finance setup remain pending under the local-only choice.
+
+
+## PR13 merged and main synchronized — 13 December 2026
+
+On Talha's explicit instruction to merge and push, verified that PR13 was open, ready and mergeable with a clean working tree. Final-head CI49093986707 completed successfully on ea98933d2ed70864e4a584e0a34386030af4728c; all completed workflow steps passed, including unit/PostgreSQL/browser tests, migrations, TypeScript/lint, both production builds and documentation contracts. The recorded complete application run on 636d377 passed 1,232 distinct tests; no duplicate local/demo counts are added.
+
+Merged with an exact-head guard at a24f9f186a6bad16780a8d31fe06d8d0164e196b on 13 December at 18:54:48 Pakistan time. Fetched origin, switched to main and fast-forwarded. A full tree comparison against the tested final PR head returned no differences. The source branch was retained. [Safe merge evidence](evidence/finance-shortcuts-merge.json) records the exact commits and successful final-head CI.
+
+Post-merge [main CI49118129132](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/49118129132) started for the merge commit and is tracked independently; no success is inferred before completion. Updated current progress, the local guide, work log and five current Word reports to replace the current pending-merge state. Documentation/API links, Word package/XML/relationships, configured private-value and whitespace checks precede the report-only commit/push on main, which triggers its own fresh CI. No application change, demo restart, credential reset, reseed, financial mutation or hosted deployment was needed for the merge. Actual company accounting/policy acceptance and hosted finance setup remain pending under the local-only choice.
