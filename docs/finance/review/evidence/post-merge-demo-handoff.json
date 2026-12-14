@@ -1,0 +1,79 @@
+{
+  "checkedOn": "2026-12-14",
+  "timezone": "Asia/Karachi",
+  "scope": "ACTUAL_RETAINED_LOCAL_DEMO_POST_MERGE_HANDOFF",
+  "roles": [
+    {
+      "account": "finance.owner@example.test",
+      "signedIn": true,
+      "financeStatus": 200,
+      "financeNavigationVisible": true,
+      "financePageVisible": true
+    },
+    {
+      "account": "finance.selected@example.test",
+      "signedIn": true,
+      "financeStatus": 200,
+      "financeNavigationVisible": true,
+      "financePageVisible": true
+    },
+    {
+      "account": "finance.unselected@example.test",
+      "signedIn": true,
+      "financeStatus": 403,
+      "financeNavigationVisible": false,
+      "financePageVisible": false
+    },
+    {
+      "account": "finance.hr@example.test",
+      "signedIn": true,
+      "financeStatus": 403,
+      "financeNavigationVisible": false,
+      "financePageVisible": false
+    },
+    {
+      "account": "finance.lead@example.test",
+      "signedIn": true,
+      "financeStatus": 403,
+      "financeNavigationVisible": false,
+      "financePageVisible": false
+    },
+    {
+      "account": "finance.member@example.test",
+      "signedIn": true,
+      "financeStatus": 403,
+      "financeNavigationVisible": false,
+      "financePageVisible": false
+    }
+  ],
+  "statementChecks": [
+    {
+      "account": "finance.owner@example.test",
+      "bank": "575000.00",
+      "netProfit": "180000.00",
+      "totalAssets": "785000.00",
+      "balanceSheetDifference": "0.00",
+      "trialPeriodDebit": "1445000.00",
+      "trialPeriodCredit": "1445000.00"
+    },
+    {
+      "account": "finance.selected@example.test",
+      "bank": "575000.00",
+      "netProfit": "180000.00",
+      "totalAssets": "785000.00",
+      "balanceSheetDifference": "0.00",
+      "trialPeriodDebit": "1445000.00",
+      "trialPeriodCredit": "1445000.00"
+    }
+  ],
+  "ownerOverviewMobile": {
+    "width": 360,
+    "taskLinks": 4,
+    "accessibilityViolations": 0,
+    "horizontalOverflow": false
+  },
+  "financialMutationRequests": 0,
+  "credentialReset": false,
+  "reseed": false,
+  "hosting": "LOCAL_ONLY"
+}

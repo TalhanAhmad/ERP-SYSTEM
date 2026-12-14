@@ -1,0 +1,49 @@
+{
+  "checkedOn": "2026-12-14",
+  "timezone": "Asia/Karachi",
+  "verifiedMainHead": "9e998a9f594627692593b88dcf97bf12f30afca0",
+  "mainCI": {
+    "run": 49118302390,
+    "url": "https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/49118302390",
+    "conclusion": "SUCCESS",
+    "allCompletedStepsSuccessful": true,
+    "countsObservedInLogs": {
+      "unit": 358,
+      "postgresqlIntegration": 806,
+      "chromium": 68,
+      "distinctTotal": 1232
+    },
+    "migrations": 84,
+    "typecheck": "PASS",
+    "lint": "PASS",
+    "normalProductionBuild": "PASS",
+    "supabaseShapedProductionBuild": "PASS",
+    "apiDocumentationPaths": 250
+  },
+  "mergeCommitCI": {
+    "run": 49118129132,
+    "headSha": "a24f9f186a6bad16780a8d31fe06d8d0164e196b",
+    "conclusion": "SUCCESS"
+  },
+  "actualDemo": {
+    "roleLogins": 6,
+    "allowedFinanceAccounts": 2,
+    "deniedFinanceAccounts": 4,
+    "privateStatementBaselineChecks": 2,
+    "mobileOverviewAccessibilityViolations": 0,
+    "horizontalOverflow": false,
+    "financialMutationRequests": 0,
+    "trackedApplicationFilesCompared": 711,
+    "allMatchRetainedDemoSource": true,
+    "restart": false,
+    "credentialReset": false,
+    "reseed": false
+  },
+  "phaseStatus": {
+    "mergedFinanceUsabilityEngineering": "COMPLETE",
+    "actualCompanyAccountingPolicyAcceptance": "PENDING",
+    "hostedFinanceSetup": "DEFERRED_BY_USER"
+  },
+  "reportOnlyFollowUpCI": "TRACKED_SEPARATELY_AFTER_PUSH",
+  "hosting": "LOCAL_ONLY"
+}

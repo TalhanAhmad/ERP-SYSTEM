@@ -16,6 +16,12 @@ Record any desired interface/workflow changes with the page, role, steps and exp
 
 Access check, 30 November 2026: owner sign-in/Finance overview passed and Talha confirmed Finance opens. PR #10 is merged and post-merge CI passed. The policy/review fields below remain pending; successful access alone does not approve the accounting examples or company settings.
 
+## Engineering handoff — 14 December 2026
+
+The local Finance usability work is merged through PR #13. Both post-merge main CI runs passed; CI49118302390 verified 9e998a9 with all 1,232 tests, both builds and documentation contracts. A fresh actual-demo check passed all six role sign-ins and expected Finance permissions. Both selected accounts reproduced bank 575000.00, profit 180000.00, assets 785000.00, zero balance-sheet difference and balanced debit/credit turnover 1445000.00. All 711 tracked application source files match the retained demo copy. [Safe handoff evidence](evidence/post-merge-demo-handoff.json) records the checks; no financial transaction was created.
+
+This completes engineering verification for the selected local review phase. Your actual company choices, reviewer/date/signature and acceptance below remain pending. Continue with the walkthrough and record your own findings; the successful synthetic demo does not fill these fields. Hosted Finance setup remains deferred under your local-only choice.
+
 ## Read these representative statements
 
 [Observed acceptance statements](acceptance-fixture.md) and [machine-readable evidence](acceptance-fixture.json) come from nine actual posted synthetic sources with zero opening, PKR currency, no tax, no January depreciation and explicit cash classifications. They are examples to review, not company books.

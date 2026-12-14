@@ -1,6 +1,6 @@
-# Finance usability review — updated 13 December 2026
+# Finance usability review — updated 14 December 2026
 
-Current status: [PR #13](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/13) is merged at a24f9f1 after final-head [CI49093986707](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/49093986707) passed on ea98933. Local main is synced and the merged tree exactly matches that tested head. Post-merge main CI and the report-only follow-up are tracked independently. Earlier dated sections retain their original publication states. Hosting stays local.
+Current status: the merged Finance usability engineering handoff is complete. Both post-merge main runs passed; [CI49118302390](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/49118302390) verified source 9e998a9 with all 1,232 tests and both builds. Actual six-role Finance access and selected-admin statement baselines passed on 14 December, and all 711 tracked application files match the retained demo copy. Actual company accounting/policy acceptance remains pending; hosted Finance stays deferred. The report-only follow-up has independent fresh CI after publication. Earlier dated sections retain their original publication states.
 
 Talha selected a review of the local finance screens and fixes for observed usability issues. Hosting stays local. The review covers the finance landing page, profit and loss, invoices/register, new invoice, new bill, new journal and report export form on desktop and mobile.
 
@@ -184,3 +184,21 @@ On Talha's explicit instruction to merge and push, verified that PR13 was open, 
 Merged with an exact-head guard at a24f9f186a6bad16780a8d31fe06d8d0164e196b on 13 December at 18:54:48 Pakistan time. Fetched origin, switched to main and fast-forwarded. A full tree comparison against the tested final PR head returned no differences. The source branch was retained. [Safe merge evidence](evidence/finance-shortcuts-merge.json) records the exact commits and successful final-head CI.
 
 Post-merge [main CI49118129132](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/49118129132) started for the merge commit and is tracked independently; no success is inferred before completion. Updated current progress, the local guide, work log and five current Word reports to replace the current pending-merge state. Documentation/API links, Word package/XML/relationships, configured private-value and whitespace checks precede the report-only commit/push on main, which triggers its own fresh CI. No application change, demo restart, credential reset, reseed, financial mutation or hosted deployment was needed for the merge. Actual company accounting/policy acceptance and hosted finance setup remain pending under the local-only choice.
+
+
+## Merged Finance usability handoff complete — 14 December 2026
+
+Both post-merge runs completed successfully: CI49118129132 for merge a24f9f1 and [CI49118302390](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/49118302390) for main 9e998a9f594627692593b88dcf97bf12f30afca0. Inspected the latter run's completed steps and actual counts: 358 unit + 806 PostgreSQL + 68 Chromium tests (1,232 distinct tests), 84 migrations, strict TypeScript, clean lint, normal and Supabase-shaped production builds and 250 API/documentation contracts. Earlier local/demo checks are not added to that full-suite total.
+
+Completed a fresh read-only Finance handoff against the actual retained demo. All six synthetic identities signed in: Finance Owner and selected Super Admin could open Finance and received status HTTP 200; unselected Super Admin, HR, Team Lead and Member had no Finance navigation, received HTTP 403 from the Finance API, and saw Page not found on the Finance page. Both selected accounts separately confirmed January 2020 bank 575000.00, earned profit 180000.00, assets 785000.00, balance-sheet difference 0.00, and trial debit/credit turnover 1445000.00 each. The owner overview at 360px retained all four task links, with zero automated WCAG violations and no horizontal page overflow. Zero financial mutation requests were issued. These read-only checks do not repeat the draft/void/export-creation scenarios of the broader demo verifier.
+
+Compared every tracked src file with the retained demo source copy: all 711 files matched main. The demo remains running at http://localhost:49278/login. No application fix, rebuild, restart, credential reset, reseed or financial posting was needed. [Actual role/statement evidence](evidence/post-merge-demo-handoff.json) and [main/source verification](evidence/merged-main-handoff.json) record this separate handoff.
+
+| Item | Status |
+| --- | --- |
+| Authorized local Finance usability engineering | Complete, merged, post-merge CI passed |
+| Actual demo access and financial baseline handoff | Passed on 14 December |
+| Talha's review of real company figures and policy decisions | Pending; use the prepared review workbook |
+| Hosted Finance setup | Deferred under the owner's local-only choice |
+
+Updated the [review workbook](reviewer-workbook.md), current progress/local guide, safe evidence, work log and five current Word reports. The workbook's company responses and review/signature fields remain unfilled. Documentation/API links, Word package/XML/relationships, configured private-value and whitespace checks precede the report-only commit/push to main, with independent fresh CI. This closes the engineering handoff for the selected local review phase; it does not establish real company accounting acceptance or hosted launch readiness.
