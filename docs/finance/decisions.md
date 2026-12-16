@@ -4,6 +4,7 @@
 | --- | --- | --- |
 | Existing stack and separate finance domain | Accepted for build | Supplied finance requirements; reuse repository stack |
 | PKR only, accrual double entry, one posting engine | Accepted for build | No foreign currency or money transfer execution |
+| Current company currency scope | Proceed with existing PKR-only setup — 17 December 2026 | User instruction after the currency question; remaining company policies and overall review stay pending |
 | Work across milestones | Previously explicitly authorized by Talha | Direct user instruction supersedes document's default daily approval rhythm; no fabricated daily effort |
 | Intended Finance Owner | Confirmed: zablerkhanahmad@gmail.com | Talha explicitly selected this existing account on 11 November; resolve and validate immutable ACTIVE SUPER_ADMIN Person ID during controlled setup, never use email alone as a grant |
 | Actual finance ownership/grants in hosted database | Not configured | No live grant or migration is created by owner identification |
@@ -53,3 +54,10 @@ F26 implements only explicitly confirmed full-month straight-line plans with exa
 ## F47 review-pack delivery — 20 November2026
 
 Talha selected “Prepare the review pack for me.” The [workbook](review/reviewer-workbook.md) and owner pack now provide representative statements, source links, edge cases, recovery evidence and an explicit policy/gap record. This completes the requested pack preparation; actual reviewer/date/company decisions and financial acceptance remain pending. Engineering evidence and live finance launch are separate. No synthetic fiscal/tax/depreciation/investment/backup policy is adopted for the company.
+
+
+## Currency-scope review — 17 December 2026
+
+Talha was asked whether to retain the current PKR-only setup or add other currencies such as USD, then instructed “go with it and push the code.” Continue with the existing PKR-only scope. This is a currency/product-scope decision; the actual chart, reporting groups, fiscal/cutover dates, taxes, other policies and overall company review remain pending.
+
+Existing application currency validation and PostgreSQL currency constraints already enforce PKR-only. Reviewed the currency, account, cash-mapping, journal and invoice validation and existing rejection cases. The four focused unit files passed all 75 tests in 644ms, including rejection of USD and exact PKR money handling. No new application code or migration was necessary for this decision. Update the review pack and current reports, verify documentation/private-value integrity, then commit/push to main. [Safe decision evidence](review/evidence/pkr-scope-review.json) records the checks. Hosted Finance stays deferred under the existing local-only choice.

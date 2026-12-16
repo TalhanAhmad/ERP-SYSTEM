@@ -1,6 +1,6 @@
-# Finance usability review — updated 14 December 2026
+# Finance usability review — updated 17 December 2026
 
-Current status: the merged Finance usability engineering handoff is complete. Both post-merge main runs passed; [CI49118302390](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/49118302390) verified source 9e998a9 with all 1,232 tests and both builds. Actual six-role Finance access and selected-admin statement baselines passed on 14 December, and all 711 tracked application files match the retained demo copy. Actual company accounting/policy acceptance remains pending; hosted Finance stays deferred. The report-only follow-up has independent fresh CI after publication. Earlier dated sections retain their original publication states.
+Current status: the merged local Finance engineering handoff is complete, and company review has started. Following the 17 December instruction to proceed with the current setup, currency scope remains PKR-only. All 75 focused existing validation tests passed, including USD rejection. Other company policies and overall review remain pending; hosted Finance stays deferred. Earlier engineering/actual-demo evidence below remains tied to its recorded dates and source. This report-only follow-up has independent fresh CI after publication.
 
 Talha selected a review of the local finance screens and fixes for observed usability issues. Hosting stays local. The review covers the finance landing page, profit and loss, invoices/register, new invoice, new bill, new journal and report export form on desktop and mobile.
 
@@ -202,3 +202,12 @@ Compared every tracked src file with the retained demo source copy: all 711 file
 | Hosted Finance setup | Deferred under the owner's local-only choice |
 
 Updated the [review workbook](reviewer-workbook.md), current progress/local guide, safe evidence, work log and five current Word reports. The workbook's company responses and review/signature fields remain unfilled. Documentation/API links, Word package/XML/relationships, configured private-value and whitespace checks precede the report-only commit/push to main, with independent fresh CI. This closes the engineering handoff for the selected local review phase; it does not establish real company accounting acceptance or hosted launch readiness.
+
+
+## Company review: proceed with PKR-only scope — 17 December 2026
+
+The next review step asked whether to keep the current PKR-only setup or support other currencies such as USD. Talha replied “go with it and push the code.” Proceed with the current PKR-only scope and record that choice in the [review workbook](reviewer-workbook.md) and [decision record](../decisions.md). The combined chart/reporting/currency row is now split so that recording currency does not mark chart/reporting groups as accepted. Remaining company policy choices and the overall reviewer/date/signature record stay pending.
+
+Existing application code already enforces this scope: the shared currency/account schemas require PKR, journal/invoice/cash-mapping validation rejects USD, and existing PostgreSQL currency constraints are present. Ran the four existing money, ledger, masters and invoice unit files; all 75 focused tests passed in 644ms. These are selected checks of the recorded currency scope, not an additional complete-suite claim. No new application source, migration, financial record or hosted configuration change was needed.
+
+[Safe scope/verification evidence](evidence/pkr-scope-review.json) records the user instruction and validation. Updated the work log, decision/review pack, current progress/local guide and five Word reports. Documentation/API links, Word package/XML/relationships, configured private-value and whitespace checks precede commit/push to main. The new documentation commit has independent fresh CI. The demo's synthetic figures remain examples; no other company accounting policy or launch acceptance is inferred from the currency choice.

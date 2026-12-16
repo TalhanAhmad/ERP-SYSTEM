@@ -1,6 +1,6 @@
 # F47 review workbook for Talha Ahmad
 
-Prepared at the user's request for their review, rather than claiming accountant acceptance. Intended Finance Owner: zablerkhanahmad@gmail.com. Actual company figures, policy choices, reviewer/date/signature and live grants remain pending.
+Prepared at the user's request for their review, rather than claiming accountant acceptance. Intended Finance Owner: zablerkhanahmad@gmail.com. Actual company figures, remaining policy choices, reviewer/date/signature and live grants remain pending. Currency scope proceeds with the current PKR-only setup as recorded below.
 
 ## Review the local demo
 
@@ -21,6 +21,12 @@ Access check, 30 November 2026: owner sign-in/Finance overview passed and Talha 
 The local Finance usability work is merged through PR #13. Both post-merge main CI runs passed; CI49118302390 verified 9e998a9 with all 1,232 tests, both builds and documentation contracts. A fresh actual-demo check passed all six role sign-ins and expected Finance permissions. Both selected accounts reproduced bank 575000.00, profit 180000.00, assets 785000.00, zero balance-sheet difference and balanced debit/credit turnover 1445000.00. All 711 tracked application source files match the retained demo copy. [Safe handoff evidence](evidence/post-merge-demo-handoff.json) records the checks; no financial transaction was created.
 
 This completes engineering verification for the selected local review phase. Your actual company choices, reviewer/date/signature and acceptance below remain pending. Continue with the walkthrough and record your own findings; the successful synthetic demo does not fill these fields. Hosted Finance setup remains deferred under your local-only choice.
+
+## Currency scope — 17 December 2026
+
+After the question whether to keep the existing PKR-only setup or add currencies such as USD, Talha instructed “go with it and push the code.” Proceed with the existing PKR-only setup. This records the currency-scope choice; it does not fill the remaining policy decisions or the overall review record below.
+
+The application already validates PKR-only through its existing currency/account, journal, invoice and cash-mapping schemas, with stored currency constraints also present. All 75 existing focused tests across money, journal, master and invoice validation passed, including USD rejection. [Decision evidence](evidence/pkr-scope-review.json) records the scope and checks. No application migration, financial record change or hosted setup was needed.
 
 ## Read these representative statements
 
@@ -57,7 +63,8 @@ Use private journal drill-down to the actual invoice, bill, receipt, payment, mo
 
 | Decision | Evidence/reference | User response |
 | --- | --- | --- |
-| Actual chart, reporting groups, PKR scope | [Posting rules](../accounting/posting-rules.md) | Pending |
+| Currency scope | [Posting rules](../accounting/posting-rules.md) | Proceed with current PKR-only setup; user instruction on 17 December 2026 |
+| Actual chart and reporting groups | [Posting rules](../accounting/posting-rules.md) | Pending |
 | Fiscal year, effective periods, cutover date/source/control reconciliation | [Opening rules](../accounting/opening-balances.md) | Pending |
 | Taxes, withholding and effective-date mappings | [Tax rules](../accounting/taxes.md) | Pending; no rates guessed |
 | Bank credit/overdraft and tax-expense presentation | [Statements](../accounting/financial-statements.md) | Pending |

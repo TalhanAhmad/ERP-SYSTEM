@@ -2,6 +2,10 @@
 
 Delivered 22 November 2026; browser/security verification 24 November and merged-main verification 25 November 2026, Asia/Karachi. Talha chose the isolated synthetic demo and then explicitly chose to keep it local after hosted capacity was unavailable. This is a separate review environment; the existing Vercel ERP and intended real Finance Owner are unchanged.
 
+## Currency review — 17 December 2026
+
+Proceed with the existing PKR-only setup following the user instruction after the currency question. Existing validation already implements this scope; 75 focused validation tests passed, including USD rejection. The [review workbook](reviewer-workbook.md) records this one choice separately from remaining company decisions. No demo rebuild or data change was needed. Hosted Finance remains deferred.
+
 ## Current handoff — 14 December 2026
 
 The local Finance usability work is merged through PR #13, and both post-merge main CI runs passed. CI49118302390 verified 9e998a9 with all 1,232 tests and both production builds. Fresh read-only checks passed for all six role sign-ins, correct Finance permissions and both selected-admin January 2020 financial baselines. The mobile overview passed accessibility/overflow checks; all 711 tracked application source files match the retained demo copy. No restart, reseed or financial posting was needed. See [the handoff evidence](evidence/post-merge-demo-handoff.json) and [usability report](usability-review.md). Your actual company accounting/policy review remains pending; hosted Finance remains deferred.

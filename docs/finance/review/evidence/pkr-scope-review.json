@@ -1,0 +1,31 @@
+{
+  "recordedOn": "2026-12-17",
+  "timezone": "Asia/Karachi",
+  "previousQuestion": "Keep the current PKR-only setup or add other currencies such as USD?",
+  "userInstruction": "go with it and push the code",
+  "scopeDecision": "PROCEED_WITH_EXISTING_PKR_ONLY_SETUP",
+  "baseMainHead": "f7e3a537b89896b4719f9101c048aa49acf11e96",
+  "existingValidation": {
+    "applicationCurrencyLiteral": "PKR",
+    "journalInvoiceCashValidation": "EXISTING_USD_REJECTION_CASES",
+    "databaseCurrencyConstraints": "EXISTING_SOURCE_INSPECTED_NO_DATABASE_CHANGE"
+  },
+  "focusedTests": {
+    "files": [
+      "tests/unit/finance-money.test.ts",
+      "tests/unit/finance-ledger.test.ts",
+      "tests/unit/finance-masters.test.ts",
+      "tests/unit/finance-invoices.test.ts"
+    ],
+    "passed": 75,
+    "durationMilliseconds": 644,
+    "newTestsAdded": false
+  },
+  "applicationCodeChanged": false,
+  "migrationsAdded": false,
+  "financialRecordsChanged": false,
+  "otherCompanyPolicies": "PENDING",
+  "overallCompanyAcceptance": "PENDING",
+  "hostedFinance": "DEFERRED_BY_USER",
+  "newDocumentationCI": "TRACKED_SEPARATELY_AFTER_PUSH"
+}
