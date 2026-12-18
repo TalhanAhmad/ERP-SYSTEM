@@ -1,0 +1,65 @@
+{
+  "checkedOn": "2026-12-18",
+  "timezone": "Asia/Karachi",
+  "baseMainHead": "0774e199260357088151fe203d74d5aa62911c9c",
+  "ciFailure": {
+    "run": 49898153756,
+    "attempt1": {
+      "step": "Initialize containers",
+      "reason": "POSTGRES_IMAGE_DOWNLOAD_AUTH_REJECTED",
+      "applicationTestsStarted": false
+    },
+    "attempt2": {
+      "step": "Run pnpm test:integration",
+      "passed": 804,
+      "failed": 2,
+      "orderingScenarioMilliseconds": 5007,
+      "defaultTestTimeoutMilliseconds": 5000,
+      "followingFailure": "FINANCE_CLOSE_STATE"
+    }
+  },
+  "fix": {
+    "file": "tests/integration/finance-closing.test.ts",
+    "scenario": "later close ordering preserves cumulative statements and earlier periods reopen only after later cutoffs",
+    "timeoutMilliseconds": 30000,
+    "scope": "ONE_TEST_ONLY",
+    "assertionsChanged": false,
+    "newTestsAdded": false,
+    "globalTimeoutChanged": false,
+    "applicationSourceChanged": false,
+    "sqlTimeoutsChanged": false
+  },
+  "localRuns": {
+    "initial": {
+      "passed": 38,
+      "failed": 3,
+      "observedStallsMilliseconds": [
+        1058471,
+        1052241,
+        915468
+      ],
+      "status": "FAILED_NOT_COUNTED_AS_FINAL_PASS"
+    },
+    "final": {
+      "files": [
+        "tests/integration/finance-closing.test.ts",
+        "tests/integration/finance-year-closing.test.ts"
+      ],
+      "passed": 41,
+      "failed": 0,
+      "durationSeconds": 46.46,
+      "orderingScenarioMilliseconds": 1977,
+      "followingWorkerScenarioMilliseconds": 628
+    }
+  },
+  "checks": {
+    "lint": "PASS",
+    "typecheck": "PASS",
+    "apiDocumentationPaths": 250,
+    "retainedDemoLoginHTTPStatus": 200
+  },
+  "fullNewSourceCI": "TRACKED_SEPARATELY_AFTER_PUSH",
+  "mergePerformed": false,
+  "accountingYear": "PENDING_USER_CHOICE",
+  "hosting": "LOCAL_ONLY"
+}
