@@ -224,3 +224,12 @@ Verification retains both local runs. The first local run recorded three excepti
 [Safe failure/fix evidence](evidence/closing-workflow-timeout.json) records the failed CI source, changed test budget and final local checks. Updated current progress/work log and the relevant Word reports. Documentation/API links, Word package/XML/relationships, configured private-value and whitespace checks precede commit/push to a separate review branch. The new full CI is independent of the historical application passes; the previous 1,232-test result is not claimed for this new test source.
 
 The accounting-year question remains unanswered; no January–December or July–June choice, fiscal-year record or retained-earnings mapping was selected. PKR-only remains the current currency scope. Hosted Finance and actual company accounting acceptance remain pending under the existing local-only choice.
+
+
+## Closing-workflow CI passed — 19 December 2026
+
+Fresh full CI [50281929091](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/50281929091) passed on the exact implementation/test source `d9028e7e09032c472f661e6d82299f89b85a3714`. Inspected the completed job and test-count lines: 358 unit + 806 PostgreSQL integration + 68 Chromium tests (1,232 total), all 84 migrations, strict TypeScript, lint, production build, Supabase-mode build and all 250 finance API contracts passed. All 39 workflow steps succeeded. The 41 focused period/year closing tests also passed locally in 46.46 seconds; this is separate evidence and is not added to the full CI count.
+
+The only source change is the 30-second per-test budget for the multi-period ordering scenario. Assertions, following worker check, application services, SQL timeout, global test timeout and database behavior remain unchanged. The prior local run with three severe stalls remains recorded as failed and is not counted as a final pass. Safe details are in [the evidence JSON](evidence/closing-workflow-timeout.json).
+
+Exact implementation source is on [PR #14](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/14); the PR is open and unmerged. This report-only follow-up is pushed separately and triggers its own CI. PKR-only scope remains recorded; accounting-year choice and the remaining company/accountant review remain pending. Hosted Finance stays deferred under the local-only choice.

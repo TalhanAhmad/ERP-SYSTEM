@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-18",
+  "checkedOn": "2026-12-19",
   "timezone": "Asia/Karachi",
   "baseMainHead": "0774e199260357088151fe203d74d5aa62911c9c",
   "ciFailure": {
@@ -58,7 +58,23 @@
     "apiDocumentationPaths": 250,
     "retainedDemoLoginHTTPStatus": 200
   },
-  "fullNewSourceCI": "TRACKED_SEPARATELY_AFTER_PUSH",
+  "fullNewSourceCI": {
+    "run": 50281929091,
+    "url": "https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/50281929091",
+    "head": "d9028e7e09032c472f661e6d82299f89b85a3714",
+    "conclusion": "SUCCESS",
+    "unitTests": 358,
+    "postgresIntegrationTests": 806,
+    "chromiumTests": 68,
+    "totalTests": 1232,
+    "migrations": 84,
+    "apiContracts": 250,
+    "typecheck": "PASS",
+    "lint": "PASS",
+    "productionBuild": "PASS",
+    "supabaseModeBuild": "PASS",
+    "workflowStepsInspected": true
+  },
   "mergePerformed": false,
   "accountingYear": "PENDING_USER_CHOICE",
   "hosting": "LOCAL_ONLY"

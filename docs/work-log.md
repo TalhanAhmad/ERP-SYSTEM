@@ -810,3 +810,10 @@ Read installed Next server/client guidance and existing closing/year-closing tes
 The first local two-file run recorded three15–18minute execution stalls,including a case already allowed30seconds,and ended38passed/3timeouts; the original CI ordering/worker cases passed. Repeated the complete period/year-closing files with fresh owned PostgreSQL fixtures: all41tests passed46.46s,including original ordering1977ms and worker628ms. Strict TypeScript and clean lint passed. Existing fixtures stopped/removed only their own generated databases/directories; the retained demo remained available with loginHTTP200. No hosted setup,retained-demo financial command,password reset or reseed occurred.
 
 Recorded safe CI/local evidence,updated current progress/usability/work log and relevant current Word reports.250 API/doc contracts,Word package/XML/relationships,configured private-value and whitespace checks precede commit/push and a new draft PR. Fresh complete CI and merge remain independent gates; no historical1,232-test success is claimed for the changed test source. PKR-only remains selected; fiscal-year and other company review choices stay pending.
+
+
+## 371 — Closing-workflow fix passed full CI; report follow-up pushed — 19 December 2026
+
+Verified PR #14 implementation head `d9028e7e09032c472f661e6d82299f89b85a3714` and [CI50281929091](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/50281929091). The complete workflow passed: 358 unit, 806 PostgreSQL integration and 68 Chromium tests (1,232 total), 84 fresh migrations, strict TypeScript, lint, both production build modes and 250 API contracts. Inspected completed workflow steps and actual test-count output. The 41 local close/year-close tests remain a separate focused result, not added to CI totals.
+
+Updated current workspace/finance progress, review log and safe evidence. The source change remains a 30-second budget on one multi-period ordering test; no assertions or application code changed. PR #14 remains unmerged. The accounting year, overall company review and hosted Finance activation remain pending/deferred.
