@@ -567,6 +567,8 @@ it("close and reopen receipts remain idempotent and conflicting request bodies c
   ).rejects.toMatchObject({ code: "FINANCE_IDEMPOTENCY_CONFLICT" });
   currentClose = (await close()).id;
 });
+// This scenario performs several authenticated close/reopen cycles on real PostgreSQL.
+// Use the same bounded workflow budget as the concurrent close/post scenario below.
 it("later close ordering preserves cumulative statements and earlier periods reopen only after later cutoffs", async () => {
   const next = (
     await config("PERIOD_CREATE", {
@@ -590,7 +592,7 @@ it("later close ordering preserves cumulative statements and earlier periods reo
     code: "FINANCE_CLOSE_INCOMPLETE",
   });
   currentClose = (await close()).id;
-});
+}, 30_000);
 it("a worker claimed before reopen cannot publish after its period is reopened", async () => {
   const job = await command(
       "EXPORT",

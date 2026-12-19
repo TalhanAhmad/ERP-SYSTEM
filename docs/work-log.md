@@ -799,3 +799,21 @@ The previous company-review question asked whether to keep PKR only or add curre
 Mainf7e3a53 was clean/synced. Reviewed existing currency/account,journal,invoice and cash-mapping validation and stored currency constraints. Four existing focused unit files passed all75 tests in644ms,including USD rejection and exact PKR amounts. No application source or migration was needed because the current implementation already enforces the chosen scope. No financial command,data import,demo reset or hosted setup occurred.
 
 Updated decisions,the reviewer workbook,progress/usability/local guide and five current Word reports;added safe scope/test evidence.250 API/documentation contracts,Word package/XML/relationships,configured private-value and whitespace checks precede commit/push to main. This documentation-only follow-up has independent fresh CI; prior complete engineering/demo checks retain their recorded sources/dates. Hosted Finance stays deferred under the local-only choice; remaining company review decisions await user input.
+
+
+## 370 — CI failure diagnosed and closing-test workflow budget fixed — 18 December 2026
+
+Continued on clean main0774e199260357088151fe203d74d5aa62911c9c after the request to continue/push. The accounting-year question remains pending; no business setting was inferred. Inspected CI49898153756: attempt1 failed before checkout while Docker Hub rejected postgres17 download; the 17December retry reached PostgreSQL/integration tests. Attempt2 ended804passed/2failed: later-close ordering timed out at5007ms against Vitest's5000ms default, then the next worker case saw FINANCE_CLOSE_STATE in the shared close fixture.
+
+Read installed Next server/client guidance and existing closing/year-closing test budgets. Created test/finance-close-workflow-timeout. Added a30_000ms limit only to the multi-period authenticated close/reopen scenario, matching an existing concurrent-close workflow in the same file. All assertions,remaining test defaults,application/SQL timeouts,permissions and financial services remain unchanged. No tests or migrations were added.
+
+The first local two-file run recorded three15–18minute execution stalls,including a case already allowed30seconds,and ended38passed/3timeouts; the original CI ordering/worker cases passed. Repeated the complete period/year-closing files with fresh owned PostgreSQL fixtures: all41tests passed46.46s,including original ordering1977ms and worker628ms. Strict TypeScript and clean lint passed. Existing fixtures stopped/removed only their own generated databases/directories; the retained demo remained available with loginHTTP200. No hosted setup,retained-demo financial command,password reset or reseed occurred.
+
+Recorded safe CI/local evidence,updated current progress/usability/work log and relevant current Word reports.250 API/doc contracts,Word package/XML/relationships,configured private-value and whitespace checks precede commit/push and a new draft PR. Fresh complete CI and merge remain independent gates; no historical1,232-test success is claimed for the changed test source. PKR-only remains selected; fiscal-year and other company review choices stay pending.
+
+
+## 371 — Closing-workflow fix passed full CI; report follow-up pushed — 19 December 2026
+
+Verified PR #14 implementation head `d9028e7e09032c472f661e6d82299f89b85a3714` and [CI50281929091](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/50281929091). The complete workflow passed: 358 unit, 806 PostgreSQL integration and 68 Chromium tests (1,232 total), 84 fresh migrations, strict TypeScript, lint, both production build modes and 250 API contracts. Inspected completed workflow steps and actual test-count output. The 41 local close/year-close tests remain a separate focused result, not added to CI totals.
+
+Updated current workspace/finance progress, review log and safe evidence. The source change remains a 30-second budget on one multi-period ordering test; no assertions or application code changed. PR #14 remains unmerged. The accounting year, overall company review and hosted Finance activation remain pending/deferred.
