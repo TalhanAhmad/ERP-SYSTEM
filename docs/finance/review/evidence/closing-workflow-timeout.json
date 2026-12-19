@@ -75,7 +75,30 @@
     "supabaseModeBuild": "PASS",
     "workflowStepsInspected": true
   },
-  "mergePerformed": false,
+  "merge": {
+    "performed": true,
+    "pullRequest": 14,
+    "mergeCommit": "8dbb1a38cdaf0fd44fe26a0b4312cce867ecdfbb",
+    "mergedAt": "2026-12-19T13:40:44Z",
+    "timezone": "Asia/Karachi",
+    "mainPostMergeCI": {
+      "run": 50494305922,
+      "url": "https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/50494305922",
+      "head": "8dbb1a38cdaf0fd44fe26a0b4312cce867ecdfbb",
+      "conclusion": "SUCCESS",
+      "unitTests": 358,
+      "postgresIntegrationTests": 806,
+      "chromiumTests": 68,
+      "totalTests": 1232,
+      "migrations": 84,
+      "apiContracts": 250,
+      "typecheck": "PASS",
+      "lint": "PASS",
+      "productionBuild": "PASS",
+      "supabaseModeBuild": "PASS",
+      "workflowStepsInspected": true
+    }
+  },
   "accountingYear": "PENDING_USER_CHOICE",
   "hosting": "LOCAL_ONLY"
 }

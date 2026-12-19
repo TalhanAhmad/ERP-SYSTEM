@@ -817,3 +817,10 @@ Recorded safe CI/local evidence,updated current progress/usability/work log and 
 Verified PR #14 implementation head `d9028e7e09032c472f661e6d82299f89b85a3714` and [CI50281929091](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/50281929091). The complete workflow passed: 358 unit, 806 PostgreSQL integration and 68 Chromium tests (1,232 total), 84 fresh migrations, strict TypeScript, lint, both production build modes and 250 API contracts. Inspected completed workflow steps and actual test-count output. The 41 local close/year-close tests remain a separate focused result, not added to CI totals.
 
 Updated current workspace/finance progress, review log and safe evidence. The source change remains a 30-second budget on one multi-period ordering test; no assertions or application code changed. PR #14 remains unmerged. The accounting year, overall company review and hosted Finance activation remain pending/deferred.
+
+
+## 372 — Merged verified closing-workflow fix; post-merge CI passed — 19 December 2026
+
+PR #14 was marked ready and merged after its report-follow-up head `8ebd3207c4542346ad788d39174ad6c218e56384` passed CI50387410999. Merge commit `8dbb1a38cdaf0fd44fe26a0b4312cce867ecdfbb` completed at 18:40:44 Asia/Karachi. Fast-forwarded local `main` to origin/main and confirmed a clean working tree. Main CI50494305922 passed on the merge commit: 1,232 tests, 84 migrations, both builds, strict TypeScript/lint and 250 API contracts. Inspected all completed workflow steps and actual test-count output.
+
+Updated current progress, safe merge/CI evidence, work log and current Word reports. No application/data changes were needed. PKR-only remains selected; the fiscal year and remaining human acceptance are pending, and hosted Finance remains deferred.

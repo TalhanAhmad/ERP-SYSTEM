@@ -232,4 +232,11 @@ Fresh full CI [50281929091](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/ru
 
 The only source change is the 30-second per-test budget for the multi-period ordering scenario. Assertions, following worker check, application services, SQL timeout, global test timeout and database behavior remain unchanged. The prior local run with three severe stalls remains recorded as failed and is not counted as a final pass. Safe details are in [the evidence JSON](evidence/closing-workflow-timeout.json).
 
-Exact implementation source is on [PR #14](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/14); the PR is open and unmerged. This report-only follow-up is pushed separately and triggers its own CI. PKR-only scope remains recorded; accounting-year choice and the remaining company/accountant review remain pending. Hosted Finance stays deferred under the local-only choice.
+Exact implementation source was merged through [PR #14](https://github.com/TalhanAhmad/ERP-SYSTEM/pull/14) at `8dbb1a38cdaf0fd44fe26a0b4312cce867ecdfbb`. The report-only follow-up passed CI50387410999; post-merge main CI50494305922 is tracked below. PKR-only scope remains recorded; accounting-year choice and the remaining company/accountant review remain pending. Hosted Finance stays deferred under the local-only choice.
+
+
+## PR #14 merged; main verification passed — 19 December 2026
+
+PR #14 was marked ready and merged after its exact final head `8ebd3207c4542346ad788d39174ad6c218e56384` passed [report-follow-up CI50387410999](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/50387410999). Merge commit is `8dbb1a38cdaf0fd44fe26a0b4312cce867ecdfbb`, merged 19 December 2026 at 18:40:44 Asia/Karachi. Local `main` was fast-forwarded and matches `origin/main`; the working tree is clean.
+
+Post-merge [main CI50494305922](https://github.com/TalhanAhmad/ERP-SYSTEM/actions/runs/50494305922) passed against the merge commit: 358 unit + 806 PostgreSQL + 68 Chromium tests (1,232), 84 migrations, strict TypeScript/lint, production and Supabase-mode builds and 250 API contracts. Inspected the completed workflow and actual test-count lines. The successful report-head run remains CI50387410999. No new application or financial data changes were required during merge. Accounting-year choice, company review and hosted Finance remain pending/deferred.
